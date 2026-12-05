@@ -1,22 +1,26 @@
 # Journal records
 
-English | [Chinese (Simplified)](README.zh-CN.md)
+English | [简体中文](README.zh-CN.md)
 
-Normative requirements and descriptive corpus references have different evidence and applicability. Current records:
+Use a journal record when checking a submission or comparing a manuscript against a journal profile. The JSON files store rule provenance and applicability. Where a record defines `build_scope`, it also specifies the intended corpus selection.
 
-| Journal | Normative coverage | Initial corpus selection scope | Eligible full texts / pool quality |
-|---|---|---|---|
-| [Language Testing](language-testing.json) | 12 verified Original Manuscript rules, including funding and competing interests | Empirical, quantitative, observational, no study tags/stage | 0 / unreviewed |
-| [外语教育研究前沿](foreign-language-education-in-china.json) | 14 verified rules for empirical research articles, including the published range of 8,000–9,000 字. The current guide requires research attachments but leaves individual-level raw files unspecified. | — | — |
-| [System](system.json) | Six rules checked in the journal guide, covering manuscript and abstract length, references, anonymity, data sharing and AI disclosure | Empirical, quantitative, quasi-experimental, no study tags/stage | 0 / unreviewed |
-| [Applied Linguistics](applied-linguistics.json) | 11 verified Article rules, including data citation and figure accessibility | Empirical, qualitative, observational process/case studies, no study tags/stage | 0 / unreviewed |
+| Journal | Record |
+| --- | --- |
+| Language Testing | [language-testing.json](language-testing.json) |
+| 外语教育研究前沿 | [foreign-language-education-in-china.json](foreign-language-education-in-china.json) |
+| System | [system.json](system.json) |
+| Applied Linguistics | [applied-linguistics.json](applied-linguistics.json) |
 
-The delegated CALL review retained 47 comparable papers and held one in the screening ledger. Named writing examples can guide scoped edits. There are zero independent human attestations and zero formally enabled journal style metrics.
+## Check submission requirements
 
-Each `build_scope` describes a selection plan targeting 30–50 usable papers. Use the completed screening and metric review to establish the actual pool. Crossref records and two acquired PDFs remain discovery materials until full-text normalization and review are complete. Official rules can apply across research orientations. Corpus comparisons must match the selected scope.
+1. Identify the journal’s official article type and submission stage. Record the manuscript language, the instructions language, and the required submission language separately.
+2. Read the applicable rule’s requirement status, value, source URL and location, date checked, and verification status. A mandatory rule supports a compliance decision only when it is applicable and verified. Keep recommendations optional. Treat null values, conflicts, and inaccessible instructions as unresolved.
+3. Recheck the official instructions for a submission decision. Use the journal’s specified counting unit and scope, and list any material that was unavailable. When the journal leaves a detail unspecified, label any local preparation estimate and retain the formal question as unresolved.
 
-Each normative rule records applicability, requirement status, value, source URL/location, date, and verification status. Only applicable, verified mandatory rules can support compliance decisions. A recommendation is optional; null means unknown, not no requirement. A past verification date does not establish current validity. At submission depth, recheck the official page; inaccessible, conflicting, or stale rules remain unresolved. System gives an ordinary ceiling of 8,000 words and allows editors to consider longer submissions. It expressly excludes references and appendices. For a conservative preparation check, the pack counts all other manuscript text once, checks the abstract separately against 250 words and reports the margin relative to 8,000. Standalone supplements are listed separately.
+The [submission procedure](../references/submission-checks.md) covers counting, anonymity, disclosures, and references.
 
-The official sources are [Language Testing](https://journals.sagepub.com/author-instructions/ltj), [System](https://www.sciencedirect.com/journal/system/publish/guide-for-authors), [外语教育研究前沿](https://www.celea.org.cn/class/23), and [Applied Linguistics](https://academic.oup.com/applij/pages/General_Instructions). These partial records do not cover every anonymity, disclosure, ethics, AI-policy, or submission-system rule. Confirm official article-type mappings and do not apply ordinary-article rules to Forum pieces or registered reports. Use the [submission procedure](../references/submission-checks.md) for journal-specific counts; missing materials prevent a whole-manuscript compliance conclusion.
+## Build and apply a corpus profile
 
-For corpus construction read [BUILD](../references/journal-build.md), then [APPLY](../references/journal-apply.md) for comparisons. Eligible n=0–14 permits normative checks only; n=15–29 is exploratory, n=30–59 standard, n>=60 extended. Every metric independently needs a non-synthetic matching pool, reviewed pool/metric quality, and effective n>=15. Retain exclusions, denominator definitions, provenance, and original anchors. Quartiles and common moves are not submission requirements.
+Use [BUILD](../references/journal-build.md) to screen comparable full texts and record exclusions, provenance, denominators, and source locations. A selection plan or discovery record does not establish eligibility. Include language, research orientation, design, article type, and study tags when matching the selection. Official submission rules may apply across multiple corpus scopes.
+
+Use [APPLY](../references/journal-apply.md) to compare the manuscript with a matching profile. An eligible pool of fewer than 15 papers supports normative checks only. Pools of 15–29 are exploratory, 30–59 standard, and 60 or more extended. Each descriptive metric also needs a reviewed pool, a reviewed metric, and an effective sample of at least 15 matching non-synthetic papers. Quartiles and recurring rhetorical moves describe a sample and carry no submission authority.

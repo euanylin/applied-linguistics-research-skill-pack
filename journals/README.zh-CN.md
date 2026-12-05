@@ -1,22 +1,26 @@
-# 期刊记录
+# 期刊档案
 
 [English](README.md) | 简体中文
 
-投稿规范与描述性语料参考使用不同的证据和适用范围。当前档案如下。
+检查投稿材料或按期刊档案比较稿件时，先查对应记录。JSON 文件保存规则来源和适用范围。如果记录含有 `build_scope`，其中还定义了拟筛选的语料范围。
 
-| 期刊 | 投稿规范覆盖 | 初始语料筛选范围 | 有效全文 / 语料池质量 |
-|---|---|---|---|
-| [Language Testing](language-testing.json) | 已核验 12 项 Original Manuscript 规则，含利益与资助声明 | 实证、定量、观察性，无附加标记或阶段 | 0 / unreviewed |
-| [外语教育研究前沿](foreign-language-education-in-china.json) | 已核验 14 项实证研究类文章规则，含公开稿长范围 8,000–9,000 字。现行指南要求实证研究附件，未明示必须提供个体层面的原始数据文件。 | — | — |
-| [System](system.json) | 已按本刊指南核验 6 项规则，涉及稿件篇幅、摘要长度、参考文献、匿名、数据共享和 AI 使用声明 | 实证、定量、准实验，无附加标记或阶段 | 0 / unreviewed |
-| [Applied Linguistics](applied-linguistics.json) | 已核验 11 项 Article 规则，含数据引用与图片替代文字 | 实证、质性、观察性过程/个案研究，无附加标记或阶段 | 0 / unreviewed |
+| 期刊 | 档案 |
+| --- | --- |
+| Language Testing | [language-testing.json](language-testing.json) |
+| 外语教育研究前沿 | [foreign-language-education-in-china.json](foreign-language-education-in-china.json) |
+| System | [system.json](system.json) |
+| Applied Linguistics | [applied-linguistics.json](applied-linguistics.json) |
 
-CALL 委托复核后有 47 篇可比论文，另 1 篇保留在筛选记录中。具名范文可直接用于改稿。独立人工签核为 0 篇，启用 0 项正式期刊风格指标。
+## 检查投稿要求
 
-各档案的 `build_scope` 记录筛选计划，目标为 30–50 篇可用论文。实际纳入范围以完成的筛选和指标复核为准。Crossref 书目和已取得的两份 PDF 在完成全文规范化与复核前仍属候选材料。官网规则可能适用于不同研究取向，语料比较需要匹配所选范围。
+1. 确认期刊的官方稿件类型和投稿阶段，分别记录稿件语言、指南语言和要求的投稿语言。
+2. 查看适用规则的必需或建议状态、具体要求、来源网址及位置、核查日期和核验状态。只有适用且已核验的强制规则才能支撑合规判断。建议项按可选项处理。空值、相互冲突或无法访问的指南保留待核。
+3. 作出投稿判断前重新查阅官方指南，按期刊规定的计数单位和范围核算，并列出未取得的材料。指南未明确某项细节时，标明本地准备估计及其范围，并保留正式判断待核。
 
-每条投稿规则记录适用范围、强制/建议状态、取值、来源 URL 与位置、日期和核验状态。只有适用且已核验的强制规则可支持合规判定；建议项属于可选要求。null 表示未知，不表示没有要求。过去的核验日期不证明当前有效。投稿级检查须重新核对官网；无法访问、冲突或过期的规则保留为待确认。System 的稿件通常以 8,000 词为限，编辑可酌情考虑较长稿件。指南明确排除参考文献和附录。技能包初筛时将其余稿内文字各计一次，单独核对摘要的 250 词上限，并报告总词数距 8,000 词的差额。独立补充材料另列。
+[投稿检查流程](../references/submission-checks.md)说明如何检查篇幅、匿名、声明和参考文献。
 
-官方来源分别是 [Language Testing](https://journals.sagepub.com/author-instructions/ltj)、[System](https://www.sciencedirect.com/journal/system/publish/guide-for-authors) 、[外语教育研究前沿](https://www.celea.org.cn/class/23) 和 [Applied Linguistics](https://academic.oup.com/applij/pages/General_Instructions)。当前记录未覆盖全部匿名、披露、伦理、AI 政策或投稿系统要求。应核对官方文章类型映射，不将普通研究文章规则直接用于 Forum 或注册报告。按[投稿检查流程](../references/submission-checks.md)核对各刊计数口径，材料不完整时不能判定整稿合规。
+## 构建和使用语料档案
 
-建库阅读 [BUILD](../references/journal-build.md)，比较稿件阅读 [APPLY](../references/journal-apply.md)。有效样本 0–14 篇仅检查规范，15–29 篇为探索性，30–59 篇为常规，60 篇及以上为扩展。每项指标均须单独满足：非合成且范围匹配、语料池与指标质量已复核、有效样本至少 15 篇。保留排除原因、分母定义、来源和原文锚点。四分位数与常见写作步骤不是投稿硬性要求。
+按 [BUILD 流程](../references/journal-build.md)筛选可比全文，记录排除项、来源、分母和原文位置。筛选方案或检索记录仍需用全文核实纳入资格。匹配时考虑语言、研究取向、设计、稿件类型和研究标记。官方投稿规则可以适用于多个语料范围。
+
+按 [APPLY 流程](../references/journal-apply.md)使用匹配的语料档案比较稿件。合格语料不足 15 篇时，只做规范检查。15–29 篇为探索性语料，30–59 篇为标准语料，60 篇及以上为扩展语料。每项描述性指标还要求语料池及该指标通过质量核查，且匹配的非合成有效样本至少有 15 篇。四分位数和常见修辞步骤用于描述样本，不构成投稿要求。
