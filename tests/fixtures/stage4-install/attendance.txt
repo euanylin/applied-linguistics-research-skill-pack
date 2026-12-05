@@ -1,0 +1,4 @@
+Synthetic attendance register. These are the final counts for the two workshops.
+Morning workshop: 12 attendees.
+Afternoon workshop: 18 attendees.
+Total across the two workshops: 30 attendees.

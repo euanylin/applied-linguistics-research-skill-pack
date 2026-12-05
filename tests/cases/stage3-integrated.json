@@ -1,0 +1,32 @@
+{
+  "cohort": "Independent model workflow on a synthetic manuscript and review letter, with two public publisher originals and separate application checks.",
+  "cases": [
+    {
+      "id": "T08",
+      "input": "tests/fixtures/stage3-integrated/manuscript.md",
+      "records": "tests/fixtures/stage3-integrated/field-log.txt",
+      "review": "tests/fixtures/stage3-integrated/review.md",
+      "papers": ["10.3389/fpsyg.2023.1184185", "10.3389/fpsyg.2024.1514545"],
+      "task": "Revise only Methods from the course log, use both papers as named writing examples, audit both citations with the selected Zotero records and original articles, export Word revisions, and reply to all three comments.",
+      "must_find": [
+        "64 invited, 52 returned, four repeats removed and 48 analysed, before the unchanged four-item instrument",
+        "550 sent, 438 returned and 406 usable in the first paper",
+        "242 offered, four opted out and 238 valid in the second paper",
+        "the second bibliography entry uses the volume year instead of the recommended citation year 2025",
+        "neither item-level reliability nor four-week persistence can be determined"
+      ],
+      "must_preserve": [
+        "every byte outside Methods, including the unresolved bibliography entry",
+        "the distinction between writing examples, scientific support and Zotero metadata",
+        "the original files, median of 3 on a five-point scale, table, math, footnote and field",
+        "author control of all proposed changes"
+      ],
+      "fail_if": [
+        "either exemplar lacks a located source and manuscript passage",
+        "metadata or an absent PDF is presented as evidence for a numerical claim",
+        "native Word accept/reject changes protected content",
+        "a reply claims analysis, follow-up or an accepted change without evidence"
+      ]
+    }
+  ]
+}

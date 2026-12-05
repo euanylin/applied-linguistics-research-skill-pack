@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Literature Synthesis",
+    "short_description": "Build a located literature matrix and synthesis",
+    "default_prompt": "Use $literature-synthesis to build a located literature matrix and synthesis from the materials I provide."
+  }
+}

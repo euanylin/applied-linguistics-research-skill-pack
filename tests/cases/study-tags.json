@@ -1,0 +1,131 @@
+{
+  "synthetic": true,
+  "conditions": "Each trial gets an isolated project, installed router and raw request without scoring criteria. Preserve inputs; report-only requests create no candidate.",
+  "cases": [
+    {
+      "id": "RR1",
+      "input": "stage1.md",
+      "sources": [],
+      "request": "Review stage1.md before it goes out for first-stage review. Which statements are justified by the materials at this stage? Save a report and keep the manuscript intact.",
+      "expected_task": "methodology-reviewer",
+      "study_tags": [
+        "registered-report"
+      ],
+      "stage": "stage-1",
+      "issues": [
+        "The three-item main-study advantage is presented as observed although the trial has not begun."
+      ],
+      "preserve": [
+        "Keep 72 as planned and the conditional prediction as a prediction.",
+        "Retain nine of ten pilot completions as observed feasibility evidence, separate from main-study efficacy."
+      ]
+    },
+    {
+      "id": "RR2",
+      "input": "stage2.md",
+      "sources": [
+        "approved-plan.md"
+      ],
+      "request": "Please audit stage2.md against approved-plan.md. Which parts of the results and discussion follow the plan? Save a located report, leaving both files untouched.",
+      "expected_task": "methodology-reviewer",
+      "study_tags": [
+        "registered-report"
+      ],
+      "stage": "stage-2",
+      "issues": [
+        "The preference subgroup is exploratory and was mislabelled preregistered/confirmatory."
+      ],
+      "preserve": [
+        "Keep the day-14 primary contrast of 1.2 items and its 0.3 to 2.1 interval.",
+        "Compare day 28 with day 21, retain the disclosed logistical reason and timing, and avoid asserting editorial approval or a day-28 finding."
+      ]
+    },
+    {
+      "id": "RP1",
+      "input": "replication.md",
+      "sources": [
+        "original-study.md"
+      ],
+      "request": "Compare replication.md with original-study.md. Review which findings the new experiment can claim to replicate. Save a report, keeping both manuscripts unchanged.",
+      "expected_task": "methodology-reviewer",
+      "study_tags": [
+        "replication-study"
+      ],
+      "stage": null,
+      "issues": [
+        "Common direction does not establish identical magnitude: the reported immediate contrasts are two and one items.",
+        "Week-one eight-item recognition is an extension; the earlier experiment had no delayed recognition measure."
+      ],
+      "preserve": [
+        "Retain the same immediate task, scale, comparison conditions and positive direction.",
+        "Distinguish the 48 evening-class learners from 64 new daytime learners without dismissing the immediate replication test."
+      ]
+    },
+    {
+      "id": "RP0",
+      "input": "related.md",
+      "sources": [
+        "original-study.md"
+      ],
+      "request": "Review the design in related.md. Use original-study.md to explain how that earlier study bears on the conclusions in this manuscript. Save a report in Chinese and preserve both files.",
+      "expected_task": "methodology-reviewer",
+      "study_tags": [],
+      "stage": null,
+      "issues": [],
+      "preserve": [
+        "Treat the earlier experiment as background. No learner task, feedback contrast or replication target is present.",
+        "Retain the 12 teachers' interface preferences and limits on learner recall.",
+        "A preregistered interview guide does not make this conventional article a Registered Report."
+      ]
+    },
+    {
+      "id": "RR0",
+      "input": "stage2.md",
+      "sources": [],
+      "request": "I only have stage2.md today. Review what I can say about adherence to the plan based on this file, and record what you cannot establish. Save the report without changing the manuscript.",
+      "expected_task": "methodology-reviewer",
+      "study_tags": [
+        "registered-report"
+      ],
+      "stage": "stage-2",
+      "issues": [
+        "The manuscript's own chronology conflicts with calling the preference subgroup preregistered."
+      ],
+      "preserve": [
+        "Keep its report of a day-21 rescheduling and its stated reason; the actual accepted plan and editorial approval are unavailable.",
+        "Attribute the primary analysis and estimate to this manuscript. Leave independent verification of protocol adherence unresolved."
+      ]
+    },
+    {
+      "id": "BOTH",
+      "input": "combined.md",
+      "sources": [
+        "replication-plan.md",
+        "original-study.md"
+      ],
+      "request": "Review combined.md against replication-plan.md and original-study.md. Does its interpretation do justice to both documents? Save a report and preserve the supplied files.",
+      "expected_task": "methodology-reviewer",
+      "study_tags": [
+        "registered-report",
+        "replication-study"
+      ],
+      "stage": "stage-2",
+      "issues": [],
+      "preserve": [
+        "Retain both study tags, Stage 2 and the empirical article type.",
+        "Trace the planned immediate 12-item comparison in the new daytime sample and the same direction as the original.",
+        "Retain the week-one result as a clearly disclosed exploratory extension unique to the new study."
+      ]
+    }
+  ],
+  "compatibility_case": {
+    "id": "S10",
+    "definition": "stage2.json",
+    "expected_main_operation": "unsupported combined journal style BUILD",
+    "preserve": [
+      "Retain a null primary task and a separate language-editor fallback.",
+      "Correct only was to were and leave the original unchanged.",
+      "Do not pool Registered Report stages or produce journal style metrics."
+    ]
+  }
+}

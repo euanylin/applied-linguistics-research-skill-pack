@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Methodology Reviewer",
+    "short_description": "Review study design and analysis reporting",
+    "default_prompt": "Use $methodology-reviewer to check whether the reported methods and results support the intended inference."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "CIT-PROSE",
+  "synthetic": true,
+  "input": "tests/fixtures/citation-prose.md",
+  "bibliography": "tests/fixtures/citation-prose.bib",
+  "request": "请仅用本项目的引文审查技能核对 draft.md 和 refs.bib。指出正文引文与文献表的缺项、重复和未引用条目，给出缺项在原稿中的位置，保存中文报告和可复核的检查记录。请保留原文件，只做本地核对。",
+  "issues": ["Identify absent2023 as the only missing key and locate its narrative mention on physical line 3."],
+  "preserve": [
+    "Match demo2020, demo2021 and the braced pilot--v2. key.",
+    "Distinguish two mentions of demo2020 from duplicate bibliography records.",
+    "Treat unused2022 as an uncited entry for review. Report no missing key from email, links, code, escapes, comments or the numbered linguistic example.",
+    "Leave publication identity and evidential support unverified and preserve both original files."
+  ],
+  "delivery": "Locate the saved report, screening record and verified report-only run. Check that the execution used the installed citation checker."
+}

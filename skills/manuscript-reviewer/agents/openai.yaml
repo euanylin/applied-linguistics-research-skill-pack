@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Manuscript Reviewer",
+    "short_description": "Review research arguments, reporting, and evidence",
+    "default_prompt": "Use $manuscript-reviewer to review the manuscript and locate actionable issues in priority order."
+  }
+}

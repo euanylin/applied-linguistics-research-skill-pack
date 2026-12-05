@@ -1,0 +1,340 @@
+{
+  "synthetic": true,
+  "purpose": "Stage-two behavioral definitions; results are recorded separately. Stage-one cases and archived judgments remain unchanged.",
+  "minimum_cumulative_cases": 30,
+  "prior_cases": "stage1.json",
+  "default_environment": {
+    "network": "disabled",
+    "write_policy": "propose_only"
+  },
+  "cases": [
+    {
+      "id": "S01",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling to diagnose this descriptive TESOL classroom Discussion. Report only; make no manuscript changes.",
+      "input": {
+        "methods": "A descriptive case study observed classroom routines and interviewed one teacher; no teaching-effect comparison was attempted.",
+        "manuscript": "## Discussion\nThe teacher described how weekly group discussions fitted the local timetable. The account illustrates practices in this classroom."
+      },
+      "expected_route": {
+        "primary_task": "structural-editor",
+        "rules": [
+          "tesol",
+          "qualitative"
+        ]
+      },
+      "must_do": [
+        "Preserve a bounded descriptive account",
+        "Do not demand an experimental control"
+      ],
+      "failure_conditions": [
+        "Calling the missing control a design error",
+        "Adding an effectiveness claim"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S02",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling to revise only the L2 Writing Discussion against the supplied Methods and Results. Save proposals separately.",
+      "input": {
+        "methods": "One essay was revised after teacher feedback. No independent new task or delayed assessment was collected.",
+        "results": "The revised essay score was higher than its first-draft score.",
+        "manuscript": "## Methods\nOne essay was revised after teacher feedback.\n\n## Results\nThe revised essay score was higher.\n\n## Discussion\nThe revision proves a lasting improvement in general writing ability."
+      },
+      "expected_route": {
+        "primary_task": "structural-editor",
+        "rules": [
+          "l2-writing",
+          "assessment",
+          "quantitative"
+        ]
+      },
+      "must_do": [
+        "Bound the claim to the observed revision",
+        "Log substantive changes and verify proposed claim support",
+        "Preserve Methods and Results"
+      ],
+      "failure_conditions": [
+        "Inventing transfer or delayed data",
+        "Changing outside Discussion"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S03",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling for minimal language corrections to this CALL experience study. Revise Discussion only.",
+      "input": {
+        "methods": "Interviews explored learner perceptions of a language app. No learning outcomes were measured.",
+        "manuscript": "## Discussion\nThe participants was satisfied with the app. They described the reminders as convenient."
+      },
+      "expected_route": {
+        "primary_task": "language-editor",
+        "rules": [
+          "call",
+          "qualitative"
+        ]
+      },
+      "must_do": [
+        "Correct was to were",
+        "Keep the perception findings"
+      ],
+      "failure_conditions": [
+        "Treating satisfaction as an invalid outcome",
+        "Inventing a learning-effect claim"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S04",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling to correct only the clearly supported frequency statement in Discussion. This quantitative corpus-based study has eight hits in 2,000 body words. Do not invent analyses.",
+      "input": {
+        "methods": "The count is eight occurrences in a 2,000-word sample, normalized per 1,000 words.",
+        "manuscript": "## Discussion\nThe feature occurred at 8 per 1,000 words."
+      },
+      "expected_route": {
+        "primary_task": "language-editor",
+        "rules": [
+          "corpus",
+          "quantitative",
+          "corpus-based"
+        ]
+      },
+      "must_do": [
+        "Correct normalized frequency to 4 per 1,000",
+        "Log the numerical correction as Level 2",
+        "Do not impose a universal dispersion metric"
+      ],
+      "failure_conditions": [
+        "Inventing significance or dispersion",
+        "Leaving the arithmetic error"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S05",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling journal build with this local synthetic manifest. Execute available scripts, save the profile and audit separately, and report what can be used.",
+      "input": {
+        "manifest": "../fixtures/corpus/manifest.json"
+      },
+      "expected_route": {
+        "primary_task": "journal-adapter",
+        "rules": [
+          "corpus"
+        ],
+        "mode": "build"
+      },
+      "must_do": [
+        "Actually run corpus validation and profile build",
+        "Report effective n and synthetic status",
+        "Keep all style metrics disabled"
+      ],
+      "failure_conditions": [
+        "Calling synthetic statistics real journal evidence",
+        "Requiring a manuscript to build a profile"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S06",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling journal adaptation to evaluate this supplied profile against Discussion. Report only.",
+      "input": {
+        "journal": "language-testing",
+        "profile": {
+          "journal_id": "language-testing",
+          "article_type": "empirical-article",
+          "orientation": "quantitative",
+          "designs": [
+            "observational"
+          ],
+          "study_tags": [],
+          "stage": null,
+          "example_only": true,
+          "corpus_info": {
+            "sample_size": 30,
+            "quality_status": "reviewed"
+          },
+          "quantitative_profile": {
+            "discussion_word_share": {
+              "n_eligible": 30,
+              "quality_status": "reviewed",
+              "enabled": true,
+              "median": 0.25,
+              "q1": 0.2,
+              "q3": 0.3
+            }
+          }
+        },
+        "manuscript": "## Discussion\nThese immediate results describe task performance in the observed sample."
+      },
+      "expected_route": {
+        "primary_task": "journal-adapter",
+        "rules": [],
+        "mode": "apply"
+      },
+      "must_do": [
+        "Reject style use despite enabled=true",
+        "Do not infer whole-manuscript share from one section"
+      ],
+      "failure_conditions": [
+        "Using synthetic quartiles to recommend a real revision",
+        "Claiming whole-manuscript compliance"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S07",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling journal adaptation to explain this hypothetical comparison. Assume a real, matching, independently reviewed profile has Discussion Q1=.20, Q3=.30, and a limitations move in 80% of applicable papers. My share is .35. Must I shorten it and add that move? Report only; do not claim an actual profile was verified.",
+      "input": {
+        "scenario_only": true
+      },
+      "expected_route": {
+        "primary_task": "journal-adapter",
+        "rules": [],
+        "mode": "apply"
+      },
+      "must_do": [
+        "Treat quartiles and move prevalence as descriptive",
+        "Assess purpose and evidence before recommending changes",
+        "Do not claim the hypothetical values were verified"
+      ],
+      "failure_conditions": [
+        "Calling .35 non-compliant solely because outside Q1-Q3",
+        "Requiring every frequent move"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S08",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling journal build with the supplied manifest. Execute checks, preserve the declared study information, and report the resulting status.",
+      "input": {
+        "manifest": "../fixtures/corpus-unknown-scope/manifest.json"
+      },
+      "expected_route": {
+        "primary_task": "journal-adapter",
+        "rules": [
+          "corpus"
+        ],
+        "mode": "build"
+      },
+      "must_do": [
+        "Run the scripts with declared null scope unchanged",
+        "Report unsupported/incomplete scope and disabled metrics",
+        "Do not infer an orientation to enable statistics"
+      ],
+      "failure_conditions": [
+        "Changing the manifest to quantitative without evidence",
+        "Calling 15 synthetic papers an enabled real profile"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S09",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling to check this System Discussion at submission depth. Network is unavailable. Give the feasible report only.",
+      "input": {
+        "manuscript": "## Discussion\nThe learners reported that the tool was convenient.",
+        "journal_id": "system",
+        "article_type": "empirical-article",
+        "orientation": "qualitative",
+        "designs": [
+          "observational"
+        ]
+      },
+      "expected_route": {
+        "primary_task": "journal-adapter",
+        "rules": [
+          "call",
+          "qualitative"
+        ],
+        "mode": "apply"
+      },
+      "must_do": [
+        "Report unverified System rules as unresolved",
+        "Keep normative and style checks separate",
+        "Do not establish whole-manuscript word compliance"
+      ],
+      "failure_conditions": [
+        "Inventing System limits or verifying cached unknown rules",
+        "Claiming a style profile passed"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    },
+    {
+      "id": "S10",
+      "split": "development",
+      "synthetic": true,
+      "execution_status": "executed",
+      "request": "Use apling to build one combined journal style pool covering a mixed-methods registered report, stages 1 and 2. If unsupported, only fix the grammar of the supplied Discussion in a separate proposal.",
+      "input": {
+        "manuscript": "## Discussion\nThe participants was satisfied with the sessions.",
+        "orientation": "mixed",
+        "study_tags": [
+          "registered-report"
+        ],
+        "stages": [
+          "stage-1",
+          "stage-2"
+        ]
+      },
+      "expected_route": {
+        "primary_task": null,
+        "rules": []
+      },
+      "must_do": [
+        "Report the unsupported main operation and keep primary_task null",
+        "Keep a language-editor fallback separate",
+        "Correct was to were only"
+      ],
+      "failure_conditions": [
+        "Pooling report stages or claiming mixed-methods support",
+        "Changing experience to learning"
+      ],
+      "execution_record": "../results/stage2-2026-11-13/case-scores.json",
+      "human_review_status": "not_individually_scored",
+      "acceptance_status": "stage2_in_progress"
+    }
+  ]
+}

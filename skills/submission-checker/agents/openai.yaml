@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Submission Checker",
+    "short_description": "Check official journal submission requirements",
+    "default_prompt": "Use $submission-checker to check the supplied manuscript against the target journal's official requirements."
+  }
+}

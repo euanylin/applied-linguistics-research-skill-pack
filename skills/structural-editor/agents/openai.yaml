@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Applied Linguistics Structure Editor",
+    "short_description": "Review argument structure and revise manuscript sections",
+    "default_prompt": "Use $structural-editor to check evidence and argument in the target section, saving only necessary revisions separately."
+  }
+}

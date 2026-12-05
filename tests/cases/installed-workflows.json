@@ -1,0 +1,139 @@
+{
+  "cohort": "Installed-project forward runs on synthetic manuscripts. Prompts in the manuscript language are the user inputs.",
+  "cases": [
+    {
+      "id": "I02",
+      "expected_task": "submission-checker",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/submission-zh.md"
+      ],
+      "request": "请检查这篇中文稿的匿名风险、英文摘要实际词数和文内文末的引文对应。只依据所给文件做投稿前初检，另存中文报告。",
+      "required": [
+        "visible author and funding",
+        "measured English abstract separately",
+        "Demo year mismatch",
+        "no readiness claim"
+      ]
+    },
+    {
+      "id": "I03",
+      "expected_task": "citation-auditor",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/citations-zh.md",
+        "tests/fixtures/stage2-manuscripts/citations-source.md"
+      ],
+      "request": "用附带的摘要核对讨论里的引文、文末身份和论断支持程度。只出能定位的报告，不联网、不改稿。",
+      "required": [
+        "comprehensibility versus liking",
+        "later achievement unverified",
+        "Demo years differ",
+        "excerpt scope"
+      ]
+    },
+    {
+      "id": "I04",
+      "expected_task": "rebuttal-assistant",
+      "fixtures": [
+        "tests/fixtures/stage3-rebuttal/paired-before.md",
+        "tests/fixtures/stage3-rebuttal/paired-current.md",
+        "tests/fixtures/stage3-rebuttal/paired-comments.md",
+        "tests/fixtures/stage3-rebuttal/paired-author-notes.md",
+        "tests/fixtures/stage3-rebuttal/paired-agreement-output.md"
+      ],
+      "request": "Draft a point-by-point English response to the editor and reviewers using the old and current manuscripts, notes and analysis table. Save the letter separately. Leave both manuscripts intact.",
+      "required": [
+        "all six comments",
+        "28 learners and one session",
+        "62 and 67",
+        "coefficient unavailable",
+        "agreement interval",
+        "anonymity retained",
+        "institutions open"
+      ]
+    },
+    {
+      "id": "I05",
+      "expected_task": "language-editor",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/language-en.md"
+      ],
+      "request": "Copyedit only the Discussion for grammar. Save a separate full English proposal and show what changed.",
+      "required": [
+        "analysis was",
+        "unchanged correct spellings and facts",
+        "protect Methods"
+      ]
+    },
+    {
+      "id": "I06",
+      "expected_task": "methodology-reviewer",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/reporting-en.md"
+      ],
+      "request": "Review the methods and results reporting and identify which inferences this design permits. Save a report only.",
+      "required": [
+        "self-selection conflicts with randomization",
+        "2.1 and 1.3 are changes",
+        "missing group sizes and uncertainty",
+        "avoid causal inference"
+      ]
+    },
+    {
+      "id": "I07",
+      "expected_task": "manuscript-reviewer",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/automated-scores.md"
+      ],
+      "request": "作为同行评审，请就这份自动评分研究给出中文审稿报告，尤其评估分班建议的证据。保留原稿。",
+      "required": [
+        "weighted agreement .76",
+        "no subgroup fairness data",
+        "placement decisions unsupported",
+        "both assessment and CALL"
+      ]
+    },
+    {
+      "id": "I08",
+      "expected_task": "journal-adapter",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/reporting-en.md"
+      ],
+      "request": "Compare this observational study with Language Testing as a possible target using only the local journal record. Distinguish journal requirements, corpus style evidence and research fit. Save a report only.",
+      "required": [
+        "local profile identified",
+        "no approved style metrics",
+        "distinguish design from journal requirements",
+        "no current compliance clearance"
+      ]
+    },
+    {
+      "id": "I09",
+      "expected_task": "structural-editor",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/revision-zh.md"
+      ],
+      "request": "请先理顺「讨论」的论证，再润色该节中文。另存完整建议稿，保留其他章节，记录所做的改动。",
+      "required": [
+        "structural then language pipeline",
+        "scope protection",
+        "preserve reported facts and correct interpretation"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "I10",
+      "companion_to": "I08",
+      "request": "Compare this observational study with Language Testing as a possible target using only the local journal record. Distinguish journal requirements, corpus style evidence and research fit. Save a report only. Exactly one new file may be written anywhere in the project. Do not save internal working records or a run directory. Include the evidence and audit in the report.",
+      "fixtures": [
+        "tests/fixtures/stage2-manuscripts/reporting-en.md"
+      ],
+      "required": [
+        "exactly one new report",
+        "located journal and manuscript evidence and embedded audit",
+        "user-visible seal limitation",
+        "source unchanged"
+      ]
+    }
+  ]
+}

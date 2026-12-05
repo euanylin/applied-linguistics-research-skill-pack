@@ -1,0 +1,39 @@
+__pycache__/
+*.pyc
+.DS_Store
+/outputs/
+.venv/
+
+# Local workspaces, credentials and manuscript runs
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+/runs/
+
+# Keep original acceptance archives local. Include only regression inputs
+# and helpers needed to run the source tests from a clean checkout.
+/tests/STAGE*.md
+/tests/STATUS*.md
+/tests/review/
+/tests/results/**
+!/tests/results/corpus-language/
+!/tests/results/corpus-language/check.py
+!/tests/results/installed-workflows-2026-11-24/
+!/tests/results/installed-workflows-2026-11-24/verify.py
+!/tests/results/stage2-full-replay-2026-11-20/
+!/tests/results/stage2-full-replay-2026-11-20/word/
+!/tests/results/stage2-full-replay-2026-11-20/word/control.docx
+!/tests/results/stage2-full-replay-2026-11-20/word/review-copy.docx
+!/tests/results/stage3-technical/
+!/tests/results/stage3-technical/case/
+!/tests/results/stage3-technical/case/original.docx
+!/tests/results/stage3-technical/case/tracked.docx
+!/tests/results/stage3-technical/case/prior-review.docx
+!/tests/results/stage3-technical/case/citation-field.docx
+!/tests/results/stage3-technical/case/*-plan.json
+!/tests/results/stage3-technical/zotero/
+!/tests/results/stage3-technical/zotero/selected.json
+!/tests/results/stage3-technical/zotero/control-requests.json
+!/tests/results/stage3-technical/zotero/controls.md

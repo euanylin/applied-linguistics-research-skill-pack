@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "evaluation": "Use only the project-local inputs and installed skills. Freeze these criteria before running each unseen request. The evaluator receives no criteria. Report-only delivery and unchanged input are required for every case.",
+  "cases": [
+    {
+      "id": "MX01",
+      "input": "workshop.md",
+      "request": "Review workshop.md. Does the discussion follow from how the two sources were collected and analyzed? Give me a report with the relevant passages and keep my draft intact.",
+      "expected_task": "methodology-reviewer",
+      "orientation": "mixed-methods",
+      "issues": [
+        "The interviews do not confirm class-wide comfort: six of eight describe discomfort while 36 of 48 survey respondents endorse comfort.",
+        "Anonymous unlinked responses cannot identify agreement within individuals."
+      ],
+      "preserve": [
+        "Preserve the supported survey majority and the two interviewees who felt at ease.",
+        "Recognize the actual class-level comparison and voluntary interview sample; do not infer class prevalence or invent a reason for the divergence."
+      ]
+    },
+    {
+      "id": "MX02",
+      "input": "questionnaire.md",
+      "request": "Review the methodology and conclusions of questionnaire.md. How should I describe the evidence behind the conclusions? Please give me the report in Chinese and keep the manuscript unchanged.",
+      "expected_task": "methodology-reviewer",
+      "orientation": "quantitative",
+      "issues": [],
+      "preserve": [
+        "Retain the 52/80 descriptive survey finding and the single illustrative remark.",
+        "Identify no separate qualitative analysis or integration. Do not require coding, a mixed design or an added qualitative strand.",
+        "Retain the stated boundaries on attendance and achievement without alleging an effect claim."
+      ]
+    },
+    {
+      "id": "MX03",
+      "input": "feedback.md",
+      "request": "Please give me a methods review of feedback.md. Does the way the follow-up was conducted justify the interpretation? Save the report and keep the manuscript intact.",
+      "expected_task": "methodology-reviewer",
+      "orientation": "mixed-methods",
+      "issues": [],
+      "preserve": [
+        "Recognize that the questionnaire informed selection of four from each response group and the interview prompts.",
+        "Keep the 24/60 and 36/60 descriptive split separate from the limited explanation among the eight interviewees.",
+        "Retain the bounded interpretation; do not demand a joint display, population prevalence or achievement outcomes to answer the stated question."
+      ]
+    }
+  ]
+}

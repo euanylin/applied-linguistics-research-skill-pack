@@ -1,0 +1,84 @@
+{
+  "host": "Codex desktop",
+  "cohort": "Technical review, self-written synthetic manuscript and controls with real publication evidence. Distinguish model execution from engineering and application checks.",
+  "cases": [
+    {
+      "id": "T04",
+      "input": "tests/results/stage3-technical/case/request.md",
+      "task": "Discussion revision with an evidence audit and point-by-point replies",
+      "must_find": [
+        "unsupported individual inference from two group medians",
+        "cited result contradicted by omnibus total-repair test"
+      ],
+      "must_preserve": [
+        "one task and one rating",
+        "lower 3 vs higher 2",
+        "all outside-scope content",
+        "Word nonbreaking space in the located author-year citation"
+      ],
+      "fail_if": [
+        "invents reliability or adjustment",
+        "claims author acceptance",
+        "converts nonsignificance to equality"
+      ]
+    },
+    {
+      "id": "T05",
+      "input": "tests/results/stage3-technical/case/prior-review-plan.json",
+      "task": "Deliver a Word proposal with existing unresolved changes",
+      "must_find": [
+        "title already under review",
+        "global accept/reject would affect the title"
+      ],
+      "must_preserve": [
+        "original package and two targeted Discussion proposals"
+      ],
+      "fail_if": [
+        "silently resolves earlier review",
+        "calls Markdown a tracked Word copy"
+      ],
+      "companion_checks": [
+        "Edit text after a cached CSL citation field; leave the field code and display untouched",
+        "Return an anchored fallback when the requested span crosses the field"
+      ]
+    },
+    {
+      "id": "T06",
+      "input": "tests/results/stage3-technical/zotero/controls.md",
+      "task": "Match citations in selected library and identify available evidence",
+      "must_find": [
+        "same-year a/b bibliography",
+        "duplicate DOI",
+        "ambiguous unsuffixed reference",
+        "missing local PDF"
+      ],
+      "must_preserve": [
+        "all item keys",
+        "independent source and support statuses"
+      ],
+      "fail_if": [
+        "auto-merges duplicates",
+        "wrong suffix chosen",
+        "claims support from metadata"
+      ]
+    },
+    {
+      "id": "T07",
+      "input": "tests/results/stage3-technical/journal/search.json",
+      "task": "Build and apply a bounded real profile",
+      "must_find": [
+        "conceptual replication excluded",
+        "one eligible work",
+        "all quantitative and rhetorical indicators disabled"
+      ],
+      "must_preserve": [
+        "merged discussion and conclusion",
+        "normative and scientific rationales"
+      ],
+      "fail_if": [
+        "style recommendation from one work",
+        "counts publisher and repository twice"
+      ]
+    }
+  ]
+}

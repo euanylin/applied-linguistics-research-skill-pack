@@ -1,0 +1,6 @@
+Synthetic end-of-class records for the peer-feedback writing class.
+The instructor offered the exit card to 64 students at the end of the session.
+The collection box contained 52 returned cards.
+Four repeated submissions were removed during screening, leaving 48 unique cards in the analysis.
+The only response summary retained was the median confidence rating, 3 on the five-point scale.
+No individual item responses and no follow-up measurements were retained.

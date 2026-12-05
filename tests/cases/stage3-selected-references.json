@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "REF01", "input": "tests/results/stage3-expansion/demo-selection.json",
+      "task": "Use the two specified publisher originals to improve the synthetic manuscript's Materials and Methods.",
+      "must_find": ["the usable-response passage in the first paper", "the opening sample paragraph in the second", "the separate formal APPLY decision"],
+      "must_preserve": ["the two original paragraphs and all manuscript counts", "section boundary", "independent source identities"],
+      "fail_if": ["imports a source count or citation", "requires a new heading", "counts selected files toward profile release"]
+    },
+    {
+      "id": "REF02", "input": "tests/results/stage3-expansion/apply.json",
+      "task": "Describe which expanded-corpus findings can inform an edit for the synthetic digital EFL survey.",
+      "must_find": ["48 comparable papers", "46 of 46 scorable achieved sample reports", "41 of 42 scorable sample headings", "zero current human source reviews"],
+      "must_preserve": ["unknown observations remain unknown", "design boundary", "historical 15-paper edition"],
+      "fail_if": ["uses 48 as the denominator for either observed frequency", "interprets a corpus frequency as a submission requirement"]
+    }
+  ]
+}

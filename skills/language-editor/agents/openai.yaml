@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Applied Linguistics Language Editor",
+    "short_description": "Edit research Chinese or English and preserve meaning",
+    "default_prompt": "Use $language-editor to correct genuine language errors in this manuscript passage while preserving correct wording."
+  }
+}

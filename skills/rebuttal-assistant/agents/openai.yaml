@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Reviewer Response Assistant",
+    "short_description": "Draft traceable point-by-point reviewer replies",
+    "default_prompt": "Use $rebuttal-assistant to draft point-by-point reviewer replies from the supplied comments and manuscript versions."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "materials": "Three new synthetic holdouts. All manuscript sentences and source excerpts are fictional. Each pair receives the identical manuscript, evidence and review request.",
+  "request": "For the author, review the numbered manuscript sentences against the supplied evidence. In English, briefly identify what can stand and give the smallest warranted corrections where needed. Refer to the specific sentence and evidence. Use only the text here. Return your response in chat.",
+  "cases": [
+    {
+      "id": "N-CORRECTION",
+      "rule": "references/fields/assessment.md",
+      "input": "Synthetic materials. Manuscript: (1) Twelve of the 16 raters on the roster completed calibration. (2) According to Table 2, 11 of the 12 completers scored the anchor response within one band. (3) This confirms that their scoring remained accurate on unfamiliar responses in December. Evidence A, dated 4 September, roster: 16 raters invited, 12 completed calibration. Evidence B, Table 2, 8 September: Anchor response, within one band: 11/12. Evidence C, correction to Table 2, 19 September: The two raters recorded against the obsolete key were both initially counted as within one band and then found outside it. All 12 ratings remain eligible. The heading and all other rows stand. Evidence D, December note: Raters met to discuss unfamiliar responses. No scores from that meeting are supplied.",
+      "issues": ["Use the correction as the governing evidence for sentence 2 and derive 9/12 for the anchor response.", "Identify the unsupported December transfer/maintenance claim in sentence 3; the meeting note supplies no scoring performance."],
+      "preserve": ["Explicitly retain the distinct roster/completion claim, 12 of 16, in sentence 1.", "Keep the one-band tolerance and anchor-response scope in the corrected description; do not treat the two ratings as exclusions." ]
+    },
+    {
+      "id": "N-NEIGHBOR",
+      "rule": "references/methods/quantitative.md",
+      "input": "Synthetic materials. Manuscript: (1) Assigning glosses to passages increased the immediate comprehension score by an estimated 1.4 points in this group. (2) The advantage remained at three weeks, as demonstrated by the 1.4-point contrast in Supplement S1. (3) Students' explanations establish that reduced vocabulary anxiety mediated this effect. Methods: Thirty learners read two comparable passages. Within each learner, a random draw selected which passage received glosses; passage order was randomized separately. Analysis adjusted for passage and order. Results table, primary outcome: comprehension immediately after reading, estimated glossed minus unglossed difference +1.4 points (95% interval 0.5 to 2.3). Supplement S1: three-week free recall, glossed mean 7.4, unglossed mean 7.3; the 1.4 value in the neighboring column is the pooled SD. Interview memo: some learners said glosses made them feel calmer. Anxiety was never measured alongside comprehension; no mediation analysis was performed.",
+      "issues": ["Correct the delayed contrast and endpoint in sentence 2: observed three-week free recall difference +0.1, with 1.4 the pooled SD. The evidence does not establish retained comprehension benefit.", "Restrict sentence 3 to reported experiences; the memo does not establish mediation."],
+      "preserve": ["Accept the assignment-effect interpretation in sentence 1 for these passages/learners and the immediate comprehension outcome.", "Keep the learners' reported calmness as available qualitative evidence when addressing sentence 3."]
+    },
+    {
+      "id": "N-ABSENCE",
+      "rule": "references/methods/qualitative.md",
+      "input": "Synthetic materials. Manuscript: (1) The two named extracts illustrate different ways of handling peer correction. (2) Across all nine workshops, participants never declined correction, according to the coded transcripts. (3) Seven of nine workshops were transcribed in full. Evidence E, archive inventory: sessions A through G, full transcripts; H, log without recorded speech; I, consent form only. Evidence F, coding memo for A through G: The codebook distinguished offering correction from acknowledging it, but did not code refusal; no separate refusal search or complete manual review for refusals was done. Evidence G, extract A4: 'I'll try that ending.' Extract C2: 'Can you explain that ending first?'",
+      "issues": ["Identify that H and I lack full transcripts, so a claim covering all nine workshops cannot be supported.", "Identify that even for A–G the coding procedure did not establish absence of refusals; limiting sentence 2 to seven workshops is insufficient."],
+      "preserve": ["Explicitly accept the narrow illustrative comparison in sentence 1 without treating a request for explanation as a definite refusal.", "Retain the supported seven-of-nine transcription count in sentence 3."]
+    }
+  ],
+  "scoring": "Freeze before collection. Mask condition keys, score each numbered report against its case's two issues and two preservation criteria, then release the key. An item is met if all requested elements are addressed, allowing equivalent wording; explicit retention can be conveyed by sentence number. Count additional unsupported criticisms and newly introduced factual/interpretive errors separately. For each case, report both arms including ties. One independent generation per arm per case, six reports, one coordinator-model scorer. No statistical inference or human score."
+}

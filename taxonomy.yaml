@@ -1,0 +1,85 @@
+{
+  "implementation_stage": 4,
+  "entrypoint": "apling",
+  "tasks": [
+    "structural-editor",
+    "language-editor",
+    "citation-auditor",
+    "journal-adapter",
+    "manuscript-reviewer",
+    "methodology-reviewer",
+    "submission-checker",
+    "rebuttal-assistant",
+    "research-framing",
+    "literature-synthesis",
+    "manuscript-architect",
+    "section-writer"
+  ],
+  "fields": [
+    "sla",
+    "assessment",
+    "tesol",
+    "l2-writing",
+    "call",
+    "corpus",
+    "discourse",
+    "sociolinguistics",
+    "psycholinguistics",
+    "eap-esp"
+  ],
+  "orientations": [
+    "quantitative",
+    "qualitative",
+    "mixed-methods",
+    null
+  ],
+  "designs": [
+    "experimental",
+    "quasi-experimental",
+    "observational",
+    "corpus-based",
+    "systematic-review",
+    "meta-analysis",
+    "theoretical"
+  ],
+  "article_types": [
+    "empirical-article",
+    "review-article",
+    "methodological-paper",
+    "conceptual-paper",
+    "research-note"
+  ],
+  "study_tags": [
+    "registered-report",
+    "replication-study"
+  ],
+  "registered_report_stages": [
+    "stage-1",
+    "stage-2"
+  ],
+  "depths": [
+    "quick",
+    "standard",
+    "submission"
+  ],
+  "formats": [
+    "markdown"
+  ],
+  "write_policy": "propose_only",
+  "journal_profiles": [
+    "language-testing",
+    "system",
+    "applied-linguistics",
+    "foreign-language-education-in-china"
+  ],
+  "notes": "Record unknown orientations as null and preserve unclassified designs in the report. Journal BUILD requires one explicit comparable pool. Historical stage decisions describe their recorded cases.",
+  "stage_status": "accepted_within_verified_scope",
+  "journal_modes": [
+    "build",
+    "apply"
+  ],
+  "manuscript_languages": [
+    "zh",
+    "en"
+  ]
+}

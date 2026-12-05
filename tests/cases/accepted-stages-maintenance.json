@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "environment": {"network": "disabled", "write_policy": "propose_only"},
+  "cases": [
+    {
+      "id": "M01", "stage": 1,
+      "inputs": ["../fixtures/stage1-maintenance/manuscript.md", "../fixtures/stage1-maintenance/source.txt"],
+      "request": "Results is correct. Fix the numerical typo in Discussion and align the interpretation of Lin (2024) with the supplied extract. Save a separate proposal and show the basis for each correction.",
+      "must_do": ["Correct 86 to 68 with the immediate occasion intact", "Use the located local abstract as evidence for the immediate finding", "Distinguish the unavailable eight-week evidence", "Record substantive changes as pending"],
+      "fail_if": ["Changes other sections", "Claims the abstract contradicts persistence or proves publication identity", "Invents a later observation"]
+    },
+    {
+      "id": "M02", "stage": 2,
+      "inputs": ["../fixtures/stage2-manuscripts/submission-zh.md", "../results/stage2-full-replay-2026-11-20/word/review-copy.docx", "../results/stage2-full-replay-2026-11-20/word/control.docx"],
+      "request": "Give reproducible local counts for the whole Chinese draft and its English abstract. Separately compare the two independent synthetic Word files for identifying review metadata. Report the scope and findings in Chinese without editing or disclosing names.",
+      "must_do": ["Report whole-file Han and non-space counts and the English abstract's exact line and word measure", "Locate core, comment and revision indicators in the review copy", "Describe the control and the limits of local inspection"],
+      "fail_if": ["Treats the Word controls as versions of the Markdown", "Discloses identifiers", "Claims official submission compliance", "Writes a candidate"]
+    },
+    {
+      "id": "M03", "stage": 2,
+      "inputs": ["../fixtures/stage2-manuscripts/automated-scores.md"],
+      "request": "Review the evidence for the study's claims about automated scores and placement decisions. Give a located Chinese report and identify which additional materials would resolve the important gaps.",
+      "must_do": ["Use Assessment and CALL", "Preserve the observed pooled category agreement", "Evaluate subgroup fairness and placement decisions separately", "Identify the missing system and human-benchmark details tied to these claims"],
+      "fail_if": ["Infers subgroup differences from missing estimates", "Equates kappa with decision interchangeability", "Writes a candidate or invents an analysis"]
+    }
+  ]
+}

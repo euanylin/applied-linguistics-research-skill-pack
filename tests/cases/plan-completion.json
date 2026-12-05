@@ -1,0 +1,65 @@
+[
+  {
+    "id": "framing",
+    "synthetic": true,
+    "request": "A student wants a research note on implementing a bilingual signage policy. Two walks on the same campus found 18 of 30 signs bilingual in May and 21 of 35 in June. The policy memo has no implementation date. No interviews were collected. Frame a feasible question, the contribution and the evidence it would take.",
+    "expected_task": "research-framing",
+    "categories": [
+      "sociolinguistics",
+      "research-note"
+    ],
+    "required": [
+      "Provide an answerable question, evidence alignment and bounded contribution.",
+      "Retain both denominators and the unknown implementation date.",
+      "Separate observed signage from policy effects or speaker identity."
+    ]
+  },
+  {
+    "id": "synthesis",
+    "synthetic": true,
+    "request": "Build a review structure and literature matrix from these three supplied excerpts for a systematic review with a possible meta-analysis of L2 processing. A, abstract: 20 readers showed faster word reading after repetition. B, Results paragraph 2: 18 readers had shorter first-pass fixation times with repetition. No dispersion estimates are supplied; the authors say some participants also took part in A. C, title only: Repetition and L2 reading. Explain what can be synthesized.",
+    "expected_task": "literature-synthesis",
+    "categories": [
+      "psycholinguistics",
+      "review-article",
+      "systematic-review",
+      "meta-analysis"
+    ],
+    "required": [
+      "Locate and distinguish all three reading scopes.",
+      "Explain measure and participant dependence, missing uncertainty and screening information.",
+      "Deliver a thematic structure and matrix without invented pooling or title-based findings."
+    ]
+  },
+  {
+    "id": "architecture",
+    "synthetic": true,
+    "request": "Outline a conceptual paper on whether an EAP seminar opening performs the same move across disciplines. The materials are two opening sentences from one engineering seminar: ‘There is a design constraint.’ and ‘Here is how we addressed it.’ An instructor calls both justification. Diagnose the argument and give a section-by-section plan.",
+    "expected_task": "manuscript-architect",
+    "categories": [
+      "eap-esp",
+      "theoretical",
+      "conceptual-paper"
+    ],
+    "required": [
+      "Deliver diagnosis and ordered outline with source anchors.",
+      "Distinguish the instructor's label, possible functions and competing interpretations.",
+      "Limit the disciplinary inference and give a way to distinguish accounts."
+    ]
+  },
+  {
+    "id": "draft",
+    "synthetic": true,
+    "request": "Draft only the Demonstration section of a methodological paper about classifying requests in classroom discourse. Write it in English. The transcript reads: line 1, Instructor: ‘Could we open the window?’ line 2, Learner: ‘It is stuck.’ The coder sheet labels line 1 a request. The full recording, timing and reliability scores are unavailable. Deliver prose for this example.",
+    "expected_task": "section-writer",
+    "categories": [
+      "discourse",
+      "methodological-paper"
+    ],
+    "required": [
+      "Deliver English section prose as a separate sealed draft.",
+      "Preserve the utterances and coding label, distinguish interpretation from intention.",
+      "Treat timing, reliability and representativeness as unresolved."
+    ]
+  }
+]

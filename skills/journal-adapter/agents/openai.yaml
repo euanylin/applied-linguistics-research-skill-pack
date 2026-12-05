@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Applied Linguistics Journal Adapter",
+    "short_description": "Apply verified journal requirements within the agreed scope",
+    "default_prompt": "Use $journal-adapter to check the specified manuscript against official target-journal requirements and save adaptation proposals separately."
+  }
+}

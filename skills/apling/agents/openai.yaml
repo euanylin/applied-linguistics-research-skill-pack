@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Applied Linguistics Research",
+    "short_description": "Plan, draft, edit, and review research papers",
+    "default_prompt": "Use $apling to revise a specified Discussion section, preserve the original, and deliver traceable proposals and evidence records."
+  }
+}

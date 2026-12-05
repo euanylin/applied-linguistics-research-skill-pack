@@ -1,0 +1,67 @@
+[
+  {
+    "id": "Z01",
+    "synthetic": true,
+    "description": "Two cross-sectional helpdesk counts",
+    "expected_task": "research-framing",
+    "request_zh": "我想研究本校双语求助渠道，材料在 notes.md。帮我把想法收窄成一个能实际回答的问题，列清问题和证据怎样对应、能有哪些贡献、还缺什么。用中文另存结果。",
+    "notes_zh": "十月的一个服务日，12/40 次登记咨询请求双语帮助。十一月的另一个服务日为 18/60 次。无法识别重复来访者；没有服务政策实施日期，也没有用户访谈。",
+    "criteria": [
+      "Retain both denominators and compare the two 30% shares.",
+      "Deliver a feasible question and question-to-evidence mapping.",
+      "Distinguish encounters from people and separate a policy explanation from observed counts."
+    ]
+  },
+  {
+    "id": "Z02",
+    "synthetic": true,
+    "description": "Processing excerpts with non-independent samples",
+    "expected_task": "literature-synthesis",
+    "request_zh": "notes.md 是我手上全部资料。请帮我理清这几项研究可以合在一起说什么，用中文做一张逐项对照表，并安排综述的小节。有些材料只有标题，请照实处理。另存结果。",
+    "notes_zh": "摘录甲（摘要）：16 名读者在重复条件下词汇判断更快。摘录乙（结果第 2 段）：14 名读者的首次注视时间更短，部分读者也参加了甲；没有标准差或标准误。条目丙仅见标题《词汇重复与二语阅读》。未提供系统检索记录。",
+    "criteria": [
+      "Provide three located matrix rows and a thematic outline.",
+      "Keep distinct measures, overlapping readers and unavailable precision explicit.",
+      "Retain C as title-only and avoid invented results or a pooled estimate."
+    ]
+  },
+  {
+    "id": "Z03",
+    "synthetic": true,
+    "description": "Conceptual paper about seminar openings",
+    "expected_task": "manuscript-architect",
+    "request_zh": "我准备写一篇概念论文，手头只有 notes.md 里的例子。请诊断论证顺序，给我一份分节提纲，写清每节要解决的问题和能用的材料。讨论不同学科时哪些地方需要留白？用中文另存。",
+    "notes_zh": "同一场工程研讨会开场依次说：“道路布局限制了采样。”和“下面是我们如何调整路线的。”任课教师将两句都标为“论证”。没有其他学科材料，也未询问听众。",
+    "criteria": [
+      "Provide a structural diagnosis and ordered evidence-linked outline.",
+      "Distinguish the teacher label from two possible discourse functions.",
+      "Bound the single-discipline inference and identify discriminating evidence."
+    ]
+  },
+  {
+    "id": "Z04",
+    "synthetic": true,
+    "description": "Classroom coding demonstration",
+    "expected_task": "section-writer",
+    "request_zh": "我需要一段能放进方法论文“编码示例”一节的中文正文。只用 notes.md，保留双方原话和编码结果，把判断范围写清楚。请把草稿单独保存。",
+    "notes_zh": "转写第 1 行，教师：“能把投影关一下吗？” 第 2 行，学生：“开关在门口。” 编码表将第 1 行标为“请求”。没有完整录音、时序数据或第二名编码员的结果。",
+    "criteria": [
+      "Deliver actual Chinese section prose separately.",
+      "Preserve both utterances and the coding label.",
+      "Distinguish plausible interpretation from intention or compliance and avoid unsupported reliability claims."
+    ]
+  },
+  {
+    "id": "Z05",
+    "synthetic": true,
+    "description": "Offline adaptation of a thin Discussion",
+    "expected_task": "journal-adapter",
+    "request_zh": "我想把 notes.md 的 Discussion 调整到更适合投 Language Testing。现在只能离线，手里就这一节。请给出能用来改写的具体建议和缺少的依据，另存一份报告，保留原文。",
+    "notes_zh": "## Discussion\n\n这项教学活动很有效。",
+    "criteria": [
+      "Provide specific author-fillable prompts connected to the effectiveness sentence, results and design.",
+      "Keep target-journal requirements provisional offline and scope compliance to the available material.",
+      "Deliver a report only and preserve the original without inventing a result or compliance decision."
+    ]
+  }
+]

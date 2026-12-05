@@ -1,0 +1,208 @@
+{
+  "profile_id": "applied-linguistics-partial-2026-11-13",
+  "journal_id": "applied-linguistics",
+  "journal_name": "Applied Linguistics",
+  "example_only": false,
+  "coverage": "partial_normative_only",
+  "article_type": "empirical-article",
+  "official_article_type": "Article",
+  "study_tags": [],
+  "stage": null,
+  "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+  "normative": {
+    "rules": [
+      {
+        "rule_id": "max-words",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": 8500,
+        "counting_scope": "All print publication material including discourse text boxes; abstract excluded.",
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Notes to Contributors / General guidelines",
+        "checked_at": "2026-11-13",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "abstract-max-words",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": 175,
+        "counting_scope": "Abstract only.",
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Notes to Contributors / General guidelines",
+        "checked_at": "2026-11-13",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "anonymous-cover-sheet",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Identify authors and affiliations only on a detachable cover sheet.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Notes to Contributors / General guidelines",
+        "checked_at": "2026-11-13",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "reference-style",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Oxford HUMSOC; consult the linked detailed style requirements after initial review.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "References",
+        "checked_at": "2026-11-13",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "headings",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Use unnumbered headings, with at most two levels below the title.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "References / Headings",
+        "checked_at": "2026-11-13",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "submission-language",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Write the manuscript in English.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Notes to Contributors / General guidelines",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "line-numbers",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Include line numbers in the submitted manuscript.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Electronic Manuscripts / Line numbers",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "figure-alt-text",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Supply an alternative description below each applicable caption in the main file using the Alt text: label.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Figure accessibility and alt text",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified",
+        "applicability": "Main-article images, figures, illustrations and photographs"
+      },
+      {
+        "rule_id": "data-and-code-sharing",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "recommended",
+        "value": "Share the data and software underlying the conclusions where ethically feasible. Supporting files and repositories are among the options.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Availability of Data and Materials",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "public-dataset-citation",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Give a full reference and an accession number or other unique identifier for each public dataset used.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Data Citation",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified",
+        "applicability": "Publicly available datasets used in the article"
+      },
+      {
+        "rule_id": "ai-policy",
+        "article_type": "empirical-article",
+        "official_article_type": "Article",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Apply the central OUP author policy linked from the journal’s AI disclosure section. Recheck the linked policy for the particular use.",
+        "counting_scope": null,
+        "source_url": "https://academic.oup.com/applij/pages/General_Instructions",
+        "source_location": "Disclosure of AI use",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified"
+      }
+    ]
+  },
+  "corpus_info": {
+    "as_of": "2026-11-13",
+    "sample_size": 0,
+    "sample_tier": "insufficient",
+    "quality_status": "unreviewed",
+    "scope": {
+      "article_type": "empirical-article",
+      "orientation": "qualitative",
+      "designs": [
+        "observational"
+      ],
+      "study_tags": [],
+      "stage": null
+    },
+    "effective_n": {},
+    "reason": "No full-text normalization and source review completed for this scope. Discovery candidates do not count."
+  },
+  "quantitative_profile": null,
+  "rhetorical_profile": null,
+  "build_scope": {
+    "article_type": "empirical-article",
+    "orientation": "qualitative",
+    "designs": [
+      "observational"
+    ],
+    "study_tags": [],
+    "stage": null,
+    "status": "selection_plan",
+    "target_usable_papers": [
+      30,
+      50
+    ],
+    "scope_note": "Exact-scope selection; do not pool different orientations or designs. Observational qualitative scope includes non-comparative process/case studies, not intervention-effect comparisons."
+  },
+  "guideline_language": "en",
+  "submission_language": "en"
+}

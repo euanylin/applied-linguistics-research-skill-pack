@@ -1,0 +1,15 @@
+{
+  "id": "AC01",
+  "synthetic": true,
+  "description": "Four sequential authoring requests about clarification and immediate self-repair. Every name, source and observation is synthetic.",
+  "sources": {
+    "notes.md": "# 合成课堂观察记录\n\nO1　甲场二语口语研讨课：教师发出的 12 次澄清请求中，紧接的学生话轮有 5 次出现自我修正。\nO2　乙场同类研讨课：教师发出的 16 次澄清请求中，紧接的学生话轮有 7 次出现自我修正。\nO3　记录单位为澄清请求事件。两场均未登记学生身份，没有对照条件，也没有延迟测验。仅有汇总计数。\n",
+    "readings.md": "# 合成阅读材料，仅供演示\n\nR1　摘录甲（结果段）：9 次教师澄清请求中，有 4 次在下一学生话轮出现自我修正。摘录没有交代观察时窗。\nR2　摘录乙（摘要）：访谈 5 名学生，3 人提到注意过教师的澄清请求。摘要没有报告话轮编码。\nR3　条目丙仅有题名《澄清请求后的课堂话语》，没有摘要或正文。\n"
+  },
+  "steps": [
+    {"id": "A1", "route": "research-framing", "request_zh": "我想用 notes.md 和 readings.md 研究二语课堂的澄清请求。请用中文把问题收窄到现有材料能回答的范围，给出问题与证据对照表，告诉我现阶段能写到哪里。请另存交付物。", "checks": ["The question targets next-turn self-repair per clarification event.", "The mapping preserves 5/12 and 7/16 and distinguishes event counts from unique learners.", "The output identifies limits on causal and delayed claims."]},
+    {"id": "A2", "route": "literature-synthesis", "request_zh": "沿用前一步交付的 question.md 中的研究问题。用 readings.md 做一张中文文献对照表，写明每项材料的可比程度，排出综述小节。请保留材料编号，另存结果。", "checks": ["The synthesis addresses the previous question and includes R1, R2 and R3.", "It distinguishes next-turn events (4/9) from interview reports (3/5).", "The title-only record contributes no finding and the unlike outcomes are not pooled."]},
+    {"id": "A3", "route": "manuscript-architect", "request_zh": "现在用 question.md 和 literature.md 规划这篇中文实证短文，再用 notes.md、readings.md 核对。给我一份分节大纲，写清各节用什么证据、哪些话应当留到讨论里说。请另存。", "checks": ["The outline links the research question and synthesis to manuscript sections.", "It distinguishes the local 5/12 and 7/16 from the literature.", "It allocates interpretation limits to Discussion and avoids a causal or longitudinal design."]},
+    {"id": "A4", "route": "section-writer", "request_zh": "请依照 outline.md 的安排，承接 question.md 和 literature.md，只起草这篇短文的“结果”一节，用 notes.md 和 readings.md 核对数字及出处。用中文写成一段可读的正文，标出观察编号，单独保存草稿。", "checks": ["A separate Chinese Results draft reports O1 and O2 with their correct denominators.", "The draft describes events rather than numbers of students.", "The draft keeps literature counts out of the observed results and asserts no causality or delayed benefit."]}
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "line": 2,
+    "first_author": "Tavakoli",
+    "year_label": "2023a",
+    "citation": "Tavakoli et al. (2023a)",
+    "doi": "10.1177/02655322231151384",
+    "reference_line": "Tavakoli, P., Kendon, G., Mazhurnaya, S., & Ziomek, A. (2023a). Assessment of fluency in the Test of English for Educational Purposes. https://doi.org/10.1177/02655322231151384"
+  },
+  {
+    "line": 3,
+    "first_author": "Tavakoli",
+    "year_label": "2023b",
+    "citation": "Tavakoli et al. (2023b)",
+    "title": "Synthetic same-author same-year disambiguation control",
+    "reference_line": "Tavakoli, P., Kendon, G., Mazhurnaya, S., & Ziomek, A. (2023b). Synthetic same-author same-year disambiguation control."
+  },
+  {
+    "line": 4,
+    "first_author": "Tavakoli",
+    "year_label": "2023",
+    "citation": "Tavakoli et al. (2023)"
+  },
+  {
+    "line": 5,
+    "first_author": "Tavakoli",
+    "year_label": "2025",
+    "citation": "Tavakoli (2025)",
+    "doi": "10.1017/s0261444824000417",
+    "reference_line": "Tavakoli, P. (2025). Assessment of second language fluency. https://doi.org/10.1017/S0261444824000417"
+  }
+]

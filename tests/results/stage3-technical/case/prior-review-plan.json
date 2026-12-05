@@ -1,0 +1,15 @@
+{
+  "source_sha256": "8e5b6154ef236d8fb57ee9876f5464d32203c6f666fca070018315adf802097d",
+  "edits": [
+    {
+      "paragraph": 17,
+      "before": "The difference proves that fewer repairs indicate higher speaking proficiency.",
+      "after": "In these two-minute recordings, the median was three self-repairs in the lower band and two in the higher band. These group summaries do not establish whether repair counts can classify individual speakers."
+    },
+    {
+      "paragraph": 18,
+      "before": "Tavakoli et al.\u00a0(2023) found that total repair distinguished all four TEEP proficiency levels.",
+      "after": "Tavakoli et al.\u00a0(2023) found no statistically significant difference in total repair across four TEEP proficiency levels. Their analysis concerned total repair on a different speaking task, so it provides context for interpreting our classroom counts."
+    }
+  ]
+}

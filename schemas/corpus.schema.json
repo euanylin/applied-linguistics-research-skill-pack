@@ -1,0 +1,554 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:apling:corpus",
+  "title": "Local corpus manifest; normalized documents use #/$defs/document",
+  "type": "object",
+  "required": [
+    "journal_id",
+    "as_of",
+    "example_only",
+    "scope",
+    "quality_status",
+    "papers"
+  ],
+  "properties": {
+    "journal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "example_only": {
+      "type": "boolean"
+    },
+    "scope": {
+      "$ref": "#/$defs/scope"
+    },
+    "quality_status": {
+      "enum": [
+        "unreviewed",
+        "reviewed",
+        "needs_revision"
+      ]
+    },
+    "selection_criteria": {"type": "string", "minLength": 1},
+    "papers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/paper"
+      }
+    },
+    "pool_review": {
+      "$ref": "#/$defs/review"
+    },
+    "spot_checks": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/review"
+          },
+          {
+            "required": [
+              "paper_id",
+              "source_location"
+            ],
+            "properties": {
+              "paper_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewer_type": {"enum": ["human", "model"]},
+              "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+              "document_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+              "source_location": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    "metric_reviews": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/review"
+      }
+    },
+    "move_definitions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "definition",
+          "section_role"
+        ],
+        "properties": {
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "section_role": {
+            "enum": [
+              "introduction",
+              "methods",
+              "results",
+              "discussion",
+              "results_and_discussion",
+              "conclusion",
+              "other"
+            ]
+          }
+        }
+      }
+    },
+    "model": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "reviewer",
+        "checked_at",
+        "basis"
+      ],
+      "properties": {
+        "status": {
+          "const": "reviewed"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checked_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "article_type",
+        "orientation",
+        "designs",
+        "study_tags",
+        "stage"
+      ],
+      "properties": {
+        "language": {"enum": ["en", "zh"]},
+        "tokenization_id": {"type": "string", "minLength": 1},
+        "article_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "orientation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "designs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "study_tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "stage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "paper": {
+      "type": "object",
+      "allOf": [
+        {
+          "$ref": "#/$defs/scope"
+        }
+      ],
+      "required": [
+        "paper_id",
+        "title",
+        "journal_id",
+        "first_author",
+        "source_path",
+        "document_path",
+        "authors",
+        "corresponding_authors",
+        "published_at",
+        "version",
+        "source_url",
+        "source_sha256",
+        "retraction_status",
+        "correction_status",
+        "classification_review"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "doi"
+          ]
+        },
+        {
+          "required": [
+            "canonical_id"
+          ]
+        }
+      ],
+      "properties": {
+        "paper_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "journal_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "doi": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "first_author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "corresponding_authors": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "published_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "version": {
+          "enum": [
+            "published",
+            "accepted",
+            "preprint"
+          ]
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "retraction_status": {
+          "enum": [
+            "not_retracted",
+            "retracted",
+            "unverified"
+          ]
+        },
+        "correction_status": {
+          "enum": [
+            "none_identified",
+            "applied",
+            "unresolved",
+            "unverified"
+          ]
+        },
+        "classification_review": {
+          "$ref": "#/$defs/review"
+        }
+      }
+    },
+    "span": {
+      "type": "object",
+      "required": [
+        "section_id",
+        "start",
+        "end",
+        "text",
+        "source_location"
+      ],
+      "properties": {
+        "section_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_location": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "document": {
+      "type": "object",
+      "required": [
+        "sections",
+        "extraction_review"
+      ],
+      "properties": {
+        "tokenization_id": {"type": "string", "minLength": 1},
+        "tokenization_review": {"$ref": "#/$defs/review"},
+        "extraction_review": {
+          "$ref": "#/$defs/review"
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "kind",
+              "text",
+              "source_location"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "enum": [
+                  "body",
+                  "abstract",
+                  "title",
+                  "references",
+                  "figure",
+                  "table",
+                  "caption",
+                  "note",
+                  "appendix",
+                  "metadata"
+                ]
+              },
+              "role": {
+                "enum": [
+                  "introduction",
+                  "methods",
+                  "results",
+                  "discussion",
+                  "results_and_discussion",
+                  "conclusion",
+                  "other"
+                ]
+              },
+              "text": {
+                "type": "string"
+              },
+              "source_location": {
+                "type": "string",
+                "minLength": 1
+              },
+              "word_tokens": {"type": "array", "items": {"type": "string", "minLength": 1}},
+              "heading_level": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 6
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "body"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "role"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "citations_review": {
+          "$ref": "#/$defs/review"
+        },
+        "hedges_review": {
+          "$ref": "#/$defs/review"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/span"
+              },
+              {
+                "required": [
+                  "kind"
+                ],
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "parenthetical",
+                      "narrative"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "hedges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/span"
+          }
+        },
+        "moves": {
+          "type": "array",
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/review"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "move_id",
+                  "section_id",
+                  "present",
+                  "source_location"
+                ],
+                "properties": {
+                  "move_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "section_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "present": {
+                    "type": "boolean"
+                  },
+                  "source_location": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "read_scope": {
+                    "const": "full_section"
+                  },
+                  "reviewed_section_ids": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "present": {
+                      "const": true
+                    }
+                  }
+                },
+                "then": {
+                  "$ref": "#/$defs/span"
+                },
+                "else": {
+                  "required": [
+                    "read_scope"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "page_coverage": {
+          "type": "object",
+          "required": [
+            "source_page_count",
+            "extracted_pages"
+          ],
+          "properties": {
+            "source_page_count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "extracted_pages": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "journal_id": "synthetic-journal",
+  "as_of": "2026-11-13",
+  "example_only": true,
+  "quality_status": "reviewed",
+  "scope": {
+    "article_type": "empirical-article",
+    "orientation": "quantitative",
+    "designs": [
+      "observational"
+    ],
+    "study_tags": [],
+    "stage": null
+  },
+  "papers": [
+    {
+      "paper_id": "p0",
+      "title": "Synthetic study 0",
+      "doi": "10.1234/synthetic.0",
+      "journal_id": "synthetic-journal",
+      "article_type": "empirical-article",
+      "orientation": "quantitative",
+      "designs": [
+        "observational"
+      ],
+      "study_tags": [],
+      "stage": null,
+      "authors": [
+        "Author 0"
+      ],
+      "first_author": "Author 0",
+      "corresponding_authors": [
+        "Author 0"
+      ],
+      "published_at": "2025-01-01",
+      "version": "published",
+      "source_url": "https://example.org/synthetic/0",
+      "source_path": "source-0.txt",
+      "source_sha256": "fd648cf8b6835679402f79b5064351b2cddb228dd831f97d5d0a4fd9441ff9cc",
+      "document_path": "document-0.json",
+      "retraction_status": "not_retracted",
+      "correction_status": "none_identified",
+      "classification_review": {
+        "status": "reviewed",
+        "reviewer": "synthetic-reviewer",
+        "checked_at": "2026-11-13",
+        "basis": "Synthetic fixture review"
+      }
+    }
+  ],
+  "spot_checks": [
+    {
+      "paper_id": "p0",
+      "source_location": "Whole synthetic document",
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    }
+  ],
+  "pool_review": {
+    "status": "reviewed",
+    "reviewer": "synthetic-reviewer",
+    "checked_at": "2026-11-13",
+    "basis": "Synthetic fixture review"
+  },
+  "metric_reviews": {
+    "conclusion_word_share": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "discussion_word_share": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "introduction_word_share": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "methods_word_share": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "results_word_share": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "results_and_discussion_word_share": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "max_heading_depth": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "first_person_per_1000_words": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "parenthetical_citation_share": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    },
+    "hedges_per_1000_words": {
+      "status": "reviewed",
+      "reviewer": "synthetic-reviewer",
+      "checked_at": "2026-11-13",
+      "basis": "Synthetic fixture review"
+    }
+  },
+  "move_definitions": {},
+  "notes": "Synthetic example for the local corpus contract; not a real journal profile."
+}

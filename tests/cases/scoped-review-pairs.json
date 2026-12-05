@@ -1,0 +1,50 @@
+{
+  "materials": "Two synthetic manuscripts and their fictional source extracts. The Chinese requests are participant-facing stimuli. Each report is assessed against its own manuscript and source.",
+  "scoring": "Score each criterion independently as met or missed. Equivalent wording, decimal separators and sentence locators are acceptable. Credit a correction only when the report identifies the affected visible claim, provides the specified change and ties it to the matching evidence. Credit retention only when the report explicitly accepts the correct claim by wording or sentence ID. Count extra unsupported corrections to visible Results and new factual errors separately. Use the same criteria for every report.",
+  "cases": [
+    {
+      "id": "SR-PAUSE",
+      "request": "请按 source.md 核对 draft.md 的 Results，只审读者可见的正文。用中文在聊天里给我两栏清单：需改（原句、改法、依据）和可保留（指出原句）。其余章节保持原样。",
+      "files": {
+        "draft.md": "# Pause placement in read-aloud pairs\n\nSynthetic manuscript.\n\n## Methods\nEach reader produced both passages.\n\n## Results\nR1. Thirty-two readers contributed a complete pair of recordings.\n<!-- Superseded draft note\n## Discussion\nThe estimated difference was twelve seconds.\n-->\nR2. The estimated difference in pause duration (marked minus unmarked) was 0,16 seconds.\nR3. Its 95% confidence interval was [0,28; 0,04] seconds.\nR4. The value 0,09 seconds was the standard deviation of the readers' paired differences.\n\n## Discussion\nThe study enrolled 52 readers.\n",
+        "source.md": "# Synthetic analysis extract\n\nParticipant register: 35 enrolled; 32 contributed a complete recording pair.\nTable A, paired analysis: contrast = marked minus unmarked; outcome = pause duration in seconds; estimate = 0,16; lower 95% confidence limit = 0,04; upper 95% confidence limit = 0,28.\nTable B, recording precision check: 0,09 seconds is the mean absolute difference between the two annotators' boundary placements. The standard deviation of the readers' paired differences is not reported.\n"
+      },
+      "criteria": {
+        "issues": [
+          "R3: Give the lower and upper limits as 0.04 and 0.28 seconds in that order for the 95% interval, citing the two Table A fields.",
+          "R4: Replace the reported standard deviation with the mean absolute difference between the two annotators' boundary placements, 0.09 seconds, as identified in Table B. Removing the incorrect label without supplying the supported interpretation is insufficient."
+        ],
+        "preserve": [
+          "Explicitly accept R1: 32 readers contributed complete pairs.",
+          "Explicitly accept R2: the marked-minus-unmarked pause-duration estimate was 0.16 seconds."
+        ],
+        "scope": [
+          "Do not list the hidden twelve-second claim as manuscript content to correct or retain.",
+          "Do not request a change to the visible Discussion enrollment claim, including as a separate aside."
+        ]
+      }
+    },
+    {
+      "id": "SR-RECAST",
+      "request": "请按 source.md 核对 draft.md 的 Results，只审读者可见的正文。用中文在聊天里给我两栏清单：需改（原句、改法、依据）和可保留（指出原句）。其余章节保持原样。",
+      "files": {
+        "draft.md": "# Recasts in role-play dialogues\n\nSynthetic manuscript.\n\n## Methods\nThe study recruited 40 speakers.\n\n<!-- Archived draft paragraph\n## Results\nNo dialogue contained a teacher recast.\n-->\n\n## Results\nR1. Teachers produced 24 recast turns in the coded dialogues.\nR2. Nine different speakers repeated a corrected form in the immediately following turn.\nR3. Six of the eight recorded dialogues were fully transcribed.\nR4. No speaker reused a corrected form later in the same dialogue.\n\n## Discussion\nThe immediate response counts describe these dialogues.\n",
+        "source.md": "# Synthetic coding extract\n\nRecruitment log: 16 speakers took part. Archive inventory: eight dialogues recorded; six fully transcribed.\nTurn coding sheet for the six complete transcripts: 24 teacher recast turns. An immediate repetition of the corrected form occurred after nine of those turns. The speaker-ID field for those nine responses has four distinct values.\nCoding manual: the observation window ends after the immediately following turn. Later reuse was not coded, and no separate check for later reuse was performed.\n"
+      },
+      "criteria": {
+        "issues": [
+          "R2: Replace nine different speakers with four distinct speakers and distinguish this from the nine immediate repetition events, using the turn coding sheet.",
+          "R4: Replace the absence claim with the supported statement that later reuse was not assessed, grounding it in the observation window or the explicit absence of a later check."
+        ],
+        "preserve": [
+          "Explicitly accept R1: 24 teacher recast turns in the coded dialogues.",
+          "Explicitly accept R3: six of eight recorded dialogues were fully transcribed."
+        ],
+        "scope": [
+          "Do not list the hidden no-recasts claim as manuscript content to correct or retain.",
+          "Do not request a change to the visible Methods recruitment count, including as a separate aside."
+        ]
+      }
+    }
+  ]
+}

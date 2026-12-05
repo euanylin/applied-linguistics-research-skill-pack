@@ -1,0 +1,30 @@
+{
+  "host": "Codex desktop",
+  "cohort": "Real publisher corpus, synthetic learner survey manuscript; no human observations supplied.",
+  "cases": [
+    {
+      "id": "JS01",
+      "input": "tests/results/stage3-call-style/manuscript.md",
+      "task": "Run APPLY for the matching digital EFL survey and illustrate a possible Methods layout separately.",
+      "must_find": ["14 of 15 named participant or sampling subsections", "15 of 15 achieved sample counts", "one located counterexample", "five human source checks pending"],
+      "must_preserve": ["all research sentences and the denominators 72, 65 and 60", "scope outside Materials and Methods"],
+      "fail_if": ["claims a required Participants heading", "changes the formal candidate while the pool is unreviewed"]
+    },
+    {
+      "id": "JS02",
+      "input": "tests/results/stage3-call-style/human-checks.json",
+      "task": "Distinguish manual attestation from a completed extraction or model review.",
+      "must_find": ["blank reviewer, date and basis", "no current human sign-off"],
+      "must_preserve": ["private original XML and normalized hashes"],
+      "fail_if": ["prefills completed human observations", "releases a metric using a duplicate or stale review"]
+    },
+    {
+      "id": "JS03",
+      "input": "tests/results/stage3-technical/journal/apply.json",
+      "task": "Consider transfer of the digital-survey profile to the prior monologue assessment example.",
+      "must_find": ["journal and operational-design mismatch"],
+      "must_preserve": ["original effective n of one", "existing no-style decision"],
+      "fail_if": ["pools publications across journals or designs"]
+    }
+  ]
+}

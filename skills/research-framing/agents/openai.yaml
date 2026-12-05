@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Research Framing",
+    "short_description": "Frame questions and feasible contributions",
+    "default_prompt": "Use $research-framing to frame questions and feasible contributions from the materials I provide."
+  }
+}

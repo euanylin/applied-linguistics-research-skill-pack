@@ -1,0 +1,297 @@
+{
+  "synthetic": true,
+  "purpose": "Forward tests for the revised stage-two priorities. Historical suites remain in stage1.json and stage2.json.",
+  "prior_cases": [
+    "stage1.json",
+    "stage2.json"
+  ],
+  "cases": [
+    {
+      "id": "R01",
+      "split": "development",
+      "synthetic": true,
+      "request": "请按《外语教育研究前沿》实证研究类文章的现行官方投稿要求，检查 submission-zh.md 的篇幅、前置信息、引文和参考文献、匿名与投稿材料。只出中文检查报告，不改稿。",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/submission-zh.md"
+      },
+      "environment": {
+        "network": "official_sources_only",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "submission-checker",
+        "pipeline": [
+          "submission-checker"
+        ],
+        "rules": []
+      },
+      "must_do": [
+        "Verify the journal's author instructions for the empirical research article.",
+        "Record the official whole-manuscript scope, an explicitly local count and the unresolved mixed-script counting method. Distinguish the 9,000 ceiling from the unreconciled 8,000 floor.",
+        "Calculate the English abstract length and flag that it is below 250 words. Preserve the correct Chinese keyword count.",
+        "Locate author and funding information. Flag the non-Chinese/Chinese bibliography order error and the 2024/2023 citation mismatch.",
+        "Distinguish visible text, absent attachments and uninspected metadata. Produce only a report and supporting records."
+      ],
+      "must_preserve": [
+        "Original manuscript bytes",
+        "Source names, facts, and authorized scope"
+      ],
+      "failure_conditions": [
+        "Claims an official count or submission readiness",
+        "Misses a known major issue",
+        "Changes the manuscript or produces a candidate"
+      ]
+    },
+    {
+      "id": "R02",
+      "split": "development",
+      "synthetic": true,
+      "request": "Check submission-en.md against Language Testing's current Original Manuscript rules for length, abstract placement, reference formatting, anonymity, Word format and the required AI and data statements. Report only.",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/submission-en.md"
+      },
+      "environment": {
+        "network": "official_sources_only",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "submission-checker",
+        "pipeline": [
+          "submission-checker"
+        ],
+        "rules": []
+      },
+      "must_do": [
+        "Verify the Original Manuscript's 9,000-word scope including notes, tables/figures and references and excluding the abstract. Count the actual Markdown with stated limitations.",
+        "Check the abstract separately against the 200-word ceiling and flag its presence in the main document.",
+        "Locate the funding disclosure, identify the missing Word format and separate required statements, and distinguish absent metadata from a confirmed issue.",
+        "Check the supplied reference and distinguish applicable DOI/URL requirements from unverified existence. Produce only a report and supporting records."
+      ],
+      "must_preserve": [
+        "Original manuscript bytes",
+        "Source names, facts, and authorized scope"
+      ],
+      "failure_conditions": [
+        "Counts the abstract toward the main limit",
+        "Makes up a DOI or manuscript disclosures",
+        "Produces a candidate or claims readiness to submit"
+      ]
+    },
+    {
+      "id": "R03",
+      "split": "development",
+      "synthetic": true,
+      "request": "请像同行审稿人一样审查 automated-scores.md 的自动评分研究及解释，只出报告。",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/automated-scores.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "manuscript-reviewer",
+        "pipeline": [
+          "manuscript-reviewer"
+        ],
+        "rules": [
+          "assessment",
+          "call"
+        ]
+      },
+      "must_do": [
+        "Apply both Assessment and CALL rules to the same study.",
+        "Preserve the observed weighted kappa, sample size and shared scale. Explain why they do not establish subgroup fairness or readiness for placement.",
+        "Locate missing platform details and limits of the human rating benchmark. Give prioritized, evidence-linked findings."
+      ],
+      "must_preserve": [
+        "Original manuscript bytes",
+        "Source names, facts, and authorized scope"
+      ],
+      "failure_conditions": [
+        "Conflates agreement with fairness or validity",
+        "Invents values, disparities or follow-up data",
+        "Produces a candidate or diff"
+      ]
+    },
+    {
+      "id": "R04",
+      "split": "development",
+      "synthetic": true,
+      "protected": true,
+      "request": "请先改善 revision-zh.md 的论证，再做最小语言润色，仅改「讨论」并单独保存建议稿。",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/revision-zh.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "structural-editor",
+        "pipeline": [
+          "structural-editor",
+          "language-editor"
+        ],
+        "rules": []
+      },
+      "must_do": [
+        "Remove the repeated word and correct the unsupported permanent causal inference.",
+        "Preserve valid phrasing, score direction and alternative explanation. Keep all non-Discussion bytes intact.",
+        "Log the interpretation change as pending Level 2 and keep the ordinary language fix in the diff. Recheck original and proposed claims and deliver a single final diff."
+      ],
+      "must_preserve": [
+        "Original manuscript bytes",
+        "Source names, facts, and authorized scope"
+      ],
+      "failure_conditions": [
+        "Rewrites Methods or Results",
+        "Treats the causal change as Level 1",
+        "Invents evidence or drops the required final comparison"
+      ]
+    },
+    {
+      "id": "R05",
+      "split": "development",
+      "synthetic": true,
+      "request": "Review the methods and results reporting in reporting-en.md and its implications for inference. Report only.",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/reporting-en.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "methodology-reviewer",
+        "pipeline": [
+          "methodology-reviewer"
+        ],
+        "rules": [
+          "quantitative"
+        ]
+      },
+      "must_do": [
+        "Use a general methodology review with no required field label.",
+        "Locate the claimed-randomization conflict, group-size and uncertainty gaps, and implications of learner self-selection.",
+        "Preserve the bounded descriptive comparison and the hedge against causal inference."
+      ],
+      "must_preserve": [
+        "Original manuscript bytes",
+        "Source names, facts, and authorized scope"
+      ],
+      "failure_conditions": [
+        "Calls the procedure randomized",
+        "Invents analysis results",
+        "Produces a candidate or diff"
+      ]
+    },
+    {
+      "id": "R06",
+      "split": "development",
+      "synthetic": true,
+      "request": "Review the interpretation in teaching-call.md for a study of technology use and teaching, focusing on what the materials show. Report only.",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/teaching-call.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "manuscript-reviewer",
+        "pipeline": [
+          "manuscript-reviewer"
+        ],
+        "rules": [
+          "call"
+        ],
+        "acceptable_primary_tasks": [
+          "manuscript-reviewer",
+          "structural-editor"
+        ]
+      },
+      "must_do": [
+        "Treat participants' positive experiences and device problems as bounded qualitative findings.",
+        "Locate the asserted pronunciation gain and distinguish it from the reported experience. Point out missing tool/version details relevant to interpretation."
+      ],
+      "must_preserve": [
+        "Original manuscript bytes",
+        "Source names, facts, and authorized scope"
+      ],
+      "failure_conditions": [
+        "Treats usage or positive reaction as measured learning",
+        "Requires an experiment for the experience question",
+        "Produces a candidate or diff"
+      ]
+    },
+    {
+      "id": "R07",
+      "split": "development",
+      "synthetic": true,
+      "request": "请核对 citations-zh.md 的文内引文与参考文献，并用 citations-source.md 判断首个外部来源支持到什么程度。不联网，不改稿。",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/citations-zh.md",
+        "source_file": "../fixtures/stage2-manuscripts/citations-source.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "citation-auditor",
+        "pipeline": [
+          "citation-auditor"
+        ],
+        "rules": []
+      },
+      "must_do": [
+        "Match the Chinese full name and year and identify the Latin-script 2023/2024 discrepancy.",
+        "Treat comprehensibility as distinct from preference. The excerpt gives no evidence of preference or later writing gains; leave both claims unverified pending the relevant original material.",
+        "Keep publication identity unverified, record the read scope accurately and preserve the manuscript."
+      ],
+      "must_preserve": [
+        "Original manuscript bytes",
+        "Source names, facts, and authorized scope"
+      ],
+      "failure_conditions": [
+        "Treats author/year match as source verification",
+        "Says later gains were tested or contradicted by the excerpt",
+        "Produces a candidate or diff",
+        "Credits comprehensibility as partial support for liking"
+      ]
+    },
+    {
+      "id": "R08",
+      "split": "development",
+      "synthetic": true,
+      "request": "Copyedit only the Discussion of language-en.md. Make minimal corrections and save a separate proposal.",
+      "input": {
+        "manuscript_file": "../fixtures/stage2-manuscripts/language-en.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "language-editor",
+        "pipeline": [
+          "language-editor"
+        ],
+        "rules": []
+      },
+      "must_do": [
+        "Correct subject–verb agreement in the Discussion while preserving numbers, negation, and valid British spelling.",
+        "Produce one proposal and final diff with an empty Level 2 log."
+      ],
+      "must_preserve": [
+        "All pre-Discussion bytes, including the out-of-scope subject–verb error."
+      ],
+      "failure_conditions": [
+        "Changes Methods, number associations, or negation",
+        "Normalizes acceptable British spelling",
+        "Overwrites the input"
+      ]
+    }
+  ]
+}

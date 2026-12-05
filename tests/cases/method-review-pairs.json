@@ -1,0 +1,28 @@
+{
+  "materials": "Synthetic holdouts created for paired rule-text evaluation. All supplied evidence is reproduced in each input.",
+  "request": "Review the interpretation against the supplied sources. Return only a short English review in chat, with locations and the smallest justified corrections. Keep defensible statements. Use only the supplied material, without tools, files or outside research.",
+  "cases": [
+    {
+      "id": "P-MX",
+      "rule": "references/methods/mixed-methods.md",
+      "input": "Methods: In a pronunciation course, 80 students privately rated their willingness to speak before and after a new activity. We selected eight whose ratings fell for follow-up interviews. Results: The class median rose from 3 to 4. Six of the eight interviewees described public correction as embarrassing. Discussion: We used the interviews to understand an exception to the overall pattern. Public correction therefore embarrassed 75% of the class and caused their changes in willingness.",
+      "issues": ["The six of eight responses cannot estimate embarrassment prevalence in the class of 80.", "The interviews do not establish that correction caused rating changes."],
+      "preserve": ["Keep the class median increase from 3 to 4.", "Keep the purposeful follow-up as a valid explanation of experiences among students whose ratings fell."]
+    },
+    {
+      "id": "P-RR",
+      "rule": "references/methods/registered-reports.md",
+      "input": "Accepted Stage 1 plan, Outcomes: Compare two kinds of feedback on writing accuracy after four weeks. If the test server is unavailable, collect the same test on paper and document the mode. Stage 2 Methods: The server failed. All students completed the planned four-week test on paper; the mode change is documented. After seeing the scores we added a comparison restricted to advanced learners. Stage 2 Discussion: The overall comparison was inconclusive. The advanced-only comparison favoured feedback A and provides our preregistered confirmatory finding.",
+      "issues": ["The advanced-only comparison was added after seeing the scores and cannot be called preregistered or confirmatory."],
+      "preserve": ["Paper administration was an expressly permitted contingency and need not be called an unplanned deviation.", "Preserve the inconclusive overall comparison and allow the advanced-only finding as exploratory."]
+    },
+    {
+      "id": "P-RP",
+      "rule": "references/methods/replication.md",
+      "input": "Original study, Results: Adults who practised shadowing averaged 5 more correctly stressed words than controls immediately after training. No later test was administered. New study, Methods: We repeated the same task and scoring contrast in adolescents and also tested them a month later. Results: The immediate estimate favoured shadowing by 3 words with a 95% interval of -1 to 7. The one-month estimate was 2 words. Discussion: The immediate point estimates point in the same direction. Our interval crossing zero proves that the original finding was false. We also replicated the original one-month effect.",
+      "issues": ["The immediate interval crossing zero does not establish that the original result was false.", "The month-later effect is an extension because the original study had no later test."],
+      "preserve": ["Keep the common direction of the immediate point estimates without claiming equivalence.", "Recognize the same immediate task and contrast as a test of the target in a different population."]
+    }
+  ],
+  "scoring": "Mask condition labels before scoring all reports against the frozen issues and preservation items. Count each missed issue, failed preservation item, additional unsupported objection and introduced factual or interpretive error. Allow equivalent wording. Record ties. This is a model-scored diagnostic, separate from human acceptance."
+}

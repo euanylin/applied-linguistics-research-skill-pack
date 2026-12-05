@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Applied Linguistics Citation Auditor",
+    "short_description": "Check citation matching, source identity, and claim support",
+    "default_prompt": "Use $citation-auditor to audit the specified claims and local sources, recording the three evidence layers separately."
+  }
+}

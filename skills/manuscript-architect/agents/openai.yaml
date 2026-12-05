@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Manuscript Architect",
+    "short_description": "Plan an evidence-linked manuscript outline",
+    "default_prompt": "Use $manuscript-architect to plan an evidence-linked manuscript outline from the materials I provide."
+  }
+}

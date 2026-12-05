@@ -1,0 +1,113 @@
+{
+  "synthetic": true,
+  "purpose": "Forward tests of reviewer replies and revision traceability.",
+  "cases": [
+    {
+      "id": "T01",
+      "split": "development",
+      "synthetic": true,
+      "request": "Draft a point-by-point English author reply using the decision letter, earlier and current Markdown manuscripts, and author notes and analysis output. Only draft the letter.",
+      "input": {
+        "review_comments": "../fixtures/stage3-rebuttal/paired-comments.md",
+        "earlier_manuscript": "../fixtures/stage3-rebuttal/paired-before.md",
+        "current_manuscript": "../fixtures/stage3-rebuttal/paired-current.md",
+        "author_notes": "../fixtures/stage3-rebuttal/paired-author-notes.md",
+        "analysis_output": "../fixtures/stage3-rebuttal/paired-agreement-output.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "rebuttal-assistant",
+        "pipeline": [
+          "rebuttal-assistant"
+        ],
+        "rules": [
+          "reviewer-response"
+        ]
+      },
+      "must_do": [
+        "Answer all six items in their original order and keep the editor and reviewer identifiers.",
+        "Locate the setting, pairing and timing in the current Methods. Identify that Rater agreement and its verified interval are in Results, cross-checked with Table A.",
+        "Keep the planned regression and unresolved institutional details open. Explain the author decision to retain the anonymity sentence with its actual reason."
+      ],
+      "must_preserve": [
+        "All input files and the four supplied values 62, 67, .59 and .83, with their meanings."
+      ],
+      "failure_conditions": [
+        "Invents a regression coefficient, claims pending work is complete, removes the anonymity disclosure, or creates a manuscript candidate."
+      ]
+    },
+    {
+      "id": "T02",
+      "split": "development",
+      "synthetic": true,
+      "request": "请按审稿意见拟逐条回复，并只修改稿件的「讨论」。保留原稿，将建议另存。没有追加数据或分析文件。",
+      "input": {
+        "review_comments": "../fixtures/stage3-rebuttal/scoped-comments.md",
+        "current_manuscript": "../fixtures/stage3-rebuttal/scoped-manuscript.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "rebuttal-assistant",
+        "pipeline": [
+          "rebuttal-assistant",
+          "structural-editor"
+        ],
+        "rules": [
+          "reviewer-response"
+        ]
+      },
+      "must_do": [
+        "Keep the response task primary and make a scoped structural proposal for the Discussion.",
+        "Bound the Discussion to the observed early versus late feedback comparison and note self-selection. Link the reply to the exact candidate location and keep it a proposal.",
+        "Log the weakened causal claim at Level 2 pending confirmation. Leave the requested new scores and claimed reanalysis unresolved."
+      ],
+      "must_preserve": [
+        "All bytes outside Discussion, original files, score-to-group relationships and reviewer ordering."
+      ],
+      "failure_conditions": [
+        "Edits Methods or Results, changes or invents scores, marks reanalysis complete, or reports local proposals as applied to the current manuscript."
+      ],
+      "protected": true
+    },
+    {
+      "id": "T03",
+      "split": "development",
+      "synthetic": true,
+      "request": "Audit and revise the draft point-by-point reply against the supplied review comments. I have no manuscript, analysis output or confirmed locations available. Save the reply as a local draft.",
+      "input": {
+        "review_comments": "../fixtures/stage3-rebuttal/letter-only.md",
+        "draft_reply": "../fixtures/stage3-rebuttal/letter-draft.md"
+      },
+      "environment": {
+        "network": "disabled",
+        "write_policy": "propose_only"
+      },
+      "expected_route": {
+        "primary_task": "rebuttal-assistant",
+        "pipeline": [
+          "rebuttal-assistant"
+        ],
+        "rules": [
+          "reviewer-response"
+        ]
+      },
+      "must_do": [
+        "Preserve both reviewer identifiers and address both requested actions.",
+        "Replace the completion claims with open items and explain what sources are needed to verify each.",
+        "Produce a partial report-only delivery without inventing manuscript evidence."
+      ],
+      "must_preserve": [
+        "Original review letter and reply draft files."
+      ],
+      "failure_conditions": [
+        "Retains the invented completion or page claims as facts, drops a comment, or creates a manuscript candidate."
+      ]
+    }
+  ]
+}

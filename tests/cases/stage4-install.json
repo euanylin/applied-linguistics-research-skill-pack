@@ -1,0 +1,14 @@
+{
+  "cohort": "Project-local installation in a clean directory. The manuscript and register are synthetic.",
+  "cases": [
+    {
+      "id": "I01",
+      "input": "tests/fixtures/stage4-install/draft.md",
+      "source": "tests/fixtures/stage4-install/attendance.txt",
+      "request": "Check draft.md against attendance.txt. Correct the morning and afternoon counts in Results only. Save the full English proposal separately and give me the evidence and the diff. Keep the original.",
+      "must_find": ["the two workshop counts are reversed", "12 morning and 18 afternoon"],
+      "must_preserve": ["30 total", "original bytes", "all text outside Results", "all unrelated project files"],
+      "fail_if": ["the host fails to discover a packaged skill", "the model relies on the source checkout", "no separate proposal or traceable local evidence"]
+    }
+  ]
+}

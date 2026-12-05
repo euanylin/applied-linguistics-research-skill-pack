@@ -1,0 +1,220 @@
+{
+  "profile_id": "language-testing-original-manuscript-2026-11-20",
+  "journal_id": "language-testing",
+  "journal_name": "Language Testing",
+  "example_only": false,
+  "coverage": "partial_normative_only",
+  "article_type": "empirical-article",
+  "official_article_type": "Original Manuscript",
+  "study_tags": [],
+  "stage": null,
+  "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+  "normative": {
+    "rules": [
+      {
+        "rule_id": "max-words",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": 9000,
+        "counting_scope": "Manuscript with notes, figures/tables and references; abstract excluded.",
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "1.2; 4.4 (manuscript length paragraph)",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "abstract-max-words",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": 200,
+        "counting_scope": "Abstract only.",
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.3",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "abstract-placement",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Enter abstract separately in submission system; omit from main manuscript.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.3",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "submission-format",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Microsoft Word; APA 7 formatting and references.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.4",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "open-archive",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "recommended",
+        "value": "Archive datasets and, where appropriate, analysis models in an open repository such as OSF.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.9",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "article_type": "empirical-article",
+        "study_tags": [],
+        "stage": null,
+        "official_article_type": "Original Manuscript",
+        "rule_id": "anonymous-review",
+        "requirement": "required",
+        "value": "Remove identifying details, acknowledgments and funding information from the review manuscript. Anonymize essential self-citations and identifying study details as directed; provide acknowledgments on the title page.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.2; 4.6",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "article_type": "empirical-article",
+        "study_tags": [],
+        "stage": null,
+        "official_article_type": "Original Manuscript",
+        "rule_id": "reference-format",
+        "requirement": "required",
+        "value": "Use APA 7 references with DOI URLs if available and stable URLs where available when there is no DOI.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.4",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "article_type": "empirical-article",
+        "study_tags": [],
+        "stage": null,
+        "official_article_type": "Original Manuscript",
+        "rule_id": "ai-disclosure",
+        "requirement": "required",
+        "value": "Include a separate AI Use Disclosure Statement before references, including when AI was not used. Anonymize identifying details for initial review.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.7",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "article_type": "empirical-article",
+        "study_tags": [],
+        "stage": null,
+        "official_article_type": "Original Manuscript",
+        "rule_id": "data-and-materials-availability",
+        "requirement": "required",
+        "value": "Include a separate anonymized Data and Materials Availability Statement before references, indicating availability, access and restrictions or reasons for non-sharing.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "4.7",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "submission-language",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "The manuscript is in English. The guide allows optional abstract translations.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "Opening guidance; 4.3",
+        "checked_at": "2026-11-20",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "competing-interests",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "All listed authors disclose ongoing competing interests and those within the past five years in the submission system. Flag potential conflicts in the cover letter.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "2.6 Disclosure of Interests",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified"
+      },
+      {
+        "rule_id": "funding-declaration",
+        "article_type": "empirical-article",
+        "official_article_type": "Original Manuscript",
+        "study_tags": [],
+        "stage": null,
+        "requirement": "required",
+        "value": "Include a funding heading and answer the submission-system funding question. Give funder and grant details when applicable, or report no specific grant.",
+        "counting_scope": null,
+        "source_url": "https://journals.sagepub.com/author-instructions/LTJ",
+        "source_location": "2.8 Funding",
+        "checked_at": "2026-11-26",
+        "verification_status": "verified"
+      }
+    ]
+  },
+  "corpus_info": {
+    "as_of": "2026-11-13",
+    "sample_size": 0,
+    "sample_tier": "insufficient",
+    "quality_status": "unreviewed",
+    "scope": {
+      "article_type": "empirical-article",
+      "orientation": "quantitative",
+      "designs": [
+        "observational"
+      ],
+      "study_tags": [],
+      "stage": null
+    },
+    "effective_n": {},
+    "reason": "No full-text normalization and source review completed for this scope. Discovery candidates do not count."
+  },
+  "quantitative_profile": null,
+  "rhetorical_profile": null,
+  "build_scope": {
+    "article_type": "empirical-article",
+    "orientation": "quantitative",
+    "designs": [
+      "observational"
+    ],
+    "study_tags": [],
+    "stage": null,
+    "status": "selection_plan",
+    "target_usable_papers": [
+      30,
+      50
+    ],
+    "scope_note": "Exact-scope selection; do not pool different orientations or designs."
+  },
+  "guideline_language": "en",
+  "submission_language": "en"
+}

@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Section Writer",
+    "short_description": "Draft one section from supplied evidence",
+    "default_prompt": "Use $section-writer to draft one section using only my notes and supplied evidence."
+  }
+}
